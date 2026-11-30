@@ -69,6 +69,9 @@ L["ATLAS_STRING_MINLEVEL"] = "Niveau Minimum"
 L["ATLAS_STRING_MINGEARLEVEL"] = "Niveau d'équipement minimum"
 
 L["ATLAS_OPTIONS_BUTTON"] = "Options"
+L["ATLAS_OPTIONS_FRAME"] = "Fenêtre d'Atlas"
+L["ATLAS_OPTIONS_FRAME_SMALL"] = "Petite fenêtre d'Atlas"
+L["ATLAS_OPTIONS_FRAME_LARGE"] = "Grande fenêtre d'Atlas"
 L["ATLAS_OPTIONS_SHOWBUT"] = "Afficher le bouton sur la mini-carte"
 L["ATLAS_OPTIONS_SHOWBUT_TIP"] = "Afficher le bouton Atlas autour de la mini-carte."
 L["ATLAS_OPTIONS_SHOWWMBUT"] = "Afficher le bouton sur la fenêtre de la carte du monde."
@@ -278,6 +281,12 @@ L["ATLAS_REOPEN_LOOT_AGAIN"] = "Veuillez rouvrir la fenêtre de butin pour recha
 --L["Scale and Transparency"] = "Scale and Transparency"
 
 L["Click to open the corresponding World Map"] = "Cliquez pour ouvrir la carte du monde correspondante"
+L["About"] = "À propos"
+L["Options"] = "Options"
+L["Addon Info"] = "Informations sur l'addon"
+L["CREDITS"] = "Crédits"
+L["CREDIT_DESC"] = "Un grand merci aux contributeurs suivants, notamment nos anciens auteurs, traducteurs, artistes et tous nos autres soutiens."
+
 --************************************************
 -- Zone Names, Acronyms, and Common Strings
 --************************************************
@@ -305,7 +314,7 @@ L["Heroic_Symbol"] = "(H)"
 L["Mythic_Symbol"] = "(M)"
 --Misc strings
 --Symbols
-L["Colon"] = "  : " -- The colon symbol to be used in string, ex: "Zone: Firelands
+L["Colon"] = " : " -- The colon symbol to be used in string, ex: "Zone: Firelands
 L["Semicolon"] = "; "
 L["L-Parenthesis"] = " ("
 L["R-Parenthesis"] = ") "

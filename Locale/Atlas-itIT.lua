@@ -88,4 +88,14 @@ L["ATLAS_MAP_PACK_GUIDE_URL_LABEL"] = "Download dei pacchetti di mappe e guida a
 
 L["ATLAS_MAP_PACK_GUIDE_COPY_HINT"] = "Fai clic sull'indirizzo per selezionarlo, quindi copialo e incollalo nel browser."
 
+L["ATLAS_OPTIONS_FRAME"] = "Finestra di Atlas"
+L["ATLAS_OPTIONS_FRAME_SMALL"] = "Finestra piccola di Atlas"
+L["ATLAS_OPTIONS_FRAME_LARGE"] = "Finestra grande di Atlas"
+
+L["About"] = "Informazioni"
+L["Options"] = "Opzioni"
+L["Addon Info"] = "Informazioni sull'addon"
+L["CREDITS"] = "Riconoscimenti"
+L["CREDIT_DESC"] = "Un ringraziamento speciale ai seguenti collaboratori, inclusi i nostri precedenti autori, traduttori, artisti e tutti gli altri sostenitori."
+
 end

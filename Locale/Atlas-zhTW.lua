@@ -66,6 +66,9 @@ L["ATLAS_STRING_MINLEVEL"] = "最低等級"
 L["ATLAS_STRING_MINGEARLEVEL"] = "最低裝備等級"
 
 L["ATLAS_OPTIONS_BUTTON"] = "選項"
+L["ATLAS_OPTIONS_FRAME"] = "Atlas 視窗"
+L["ATLAS_OPTIONS_FRAME_SMALL"] = "小型 Atlas 視窗"
+L["ATLAS_OPTIONS_FRAME_LARGE"] = "大型 Atlas 視窗"
 L["ATLAS_OPTIONS_SHOWBUT"] = "在小地圖旁顯示 Atlas 按鈕"
 L["ATLAS_OPTIONS_SHOWBUT_TIP"] = "在小地圖旁顯示 Atlas 按鈕"
 L["ATLAS_OPTIONS_SHOWWMBUT"] = "在世界地圖上顯示 Atlas 按鈕"
@@ -296,6 +299,12 @@ L["Click to open the corresponding World Map"] = "點擊開啟對應的世界地
 L["Cannot open the AddOns window during combat."] = "戰鬥中無法開啟插件視窗。"
 L["AddonList frame is not available."] = "插件列表視窗目前無法使用。"
 
+L["About"] = "關於"
+L["Options"] = "選項"
+L["Addon Info"] = "插件資訊"
+L["CREDITS"] = "鳴謝"
+L["CREDIT_DESC"] = "特別感謝以下貢獻者，包括我們先前的作者、翻譯人員、美術人員及所有其他支持者。"
+
 --************************************************
 -- Zone Names, Acronyms, and Common Strings
 --************************************************
@@ -322,19 +331,19 @@ L["Midsummer Festival"] = "仲夏節慶"
 L["Heroic_Symbol"] = "（英雄）"
 L["Mythic_Symbol"] = "（傳奇）"
 --Misc strings
-	--Symbols
-	L["Colon"] = "：" -- The colon symbol to be used in string, ex: "Zone: Firelands
-	L["Semicolon"] = "；"
-	L["L-Parenthesis"] = "（"
-	L["R-Parenthesis"] = "）"
-	L["Comma"] = "，"
-	L["Period"] = "。"
-	L["Hyphen"] = "－"
-	L["Slash"] = "／"
-	L["L-SBracket"] = "【"
-	L["R-SBracket"] = "】"
-	L["L-DQuote"] = "「"
-	L["R-DQuote"] = "」"
+--Symbols
+L["Colon"] = "：" -- The colon symbol to be used in string, ex: "Zone: Firelands
+L["Semicolon"] = "；"
+L["L-Parenthesis"] = "（"
+L["R-Parenthesis"] = "）"
+L["Comma"] = "，"
+L["Period"] = "。"
+L["Hyphen"] = "－"
+L["Slash"] = "／"
+L["L-SBracket"] = "【"
+L["R-SBracket"] = "】"
+L["L-DQuote"] = "「"
+L["R-DQuote"] = "」"
 L["Adult"] = "成年"
 L["AKA"] = "又稱"
 L["Arcane Container"] = "秘法容器"

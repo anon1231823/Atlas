@@ -72,6 +72,9 @@ L["ATLAS_STRING_MINLEVEL"] = "Минимальный уровень"
 L["ATLAS_STRING_MINGEARLEVEL"] = "Минимальный уровень вещей"
 
 L["ATLAS_OPTIONS_BUTTON"] = "Настройки"
+L["ATLAS_OPTIONS_FRAME"] = "Окно Atlas"
+L["ATLAS_OPTIONS_FRAME_SMALL"] = "Малое окно Atlas"
+L["ATLAS_OPTIONS_FRAME_LARGE"] = "Большое окно Atlas"
 L["ATLAS_OPTIONS_SHOWBUT"] = "Показывать кнопку возле миникарты"
 L["ATLAS_OPTIONS_SHOWBUT_TIP"] = "Показывает кнопку Atlas возле миникарты."
 L["ATLAS_OPTIONS_SHOWWMBUT"] = "Показать кнопку в окне карты мира."
@@ -285,6 +288,12 @@ L["ATLAS_REOPEN_LOOT_AGAIN"] = "Пожалуйста, откройте зано�
 L["Scale and Transparency"] = "Масштаб и прозрачность"
 
 L["Click to open the corresponding World Map"] = "Нажмите, чтобы открыть соответствующую карту мира"
+L["About"] = "Об аддоне"
+L["Options"] = "Настройки"
+L["Addon Info"] = "Информация об аддоне"
+L["CREDITS"] = "Благодарности"
+L["CREDIT_DESC"] = "Особая благодарность следующим участникам, включая наших бывших авторов, переводчиков, художников и всех остальных, кто нас поддерживал."
+
 --************************************************
 -- Zone Names, Acronyms, and Common Strings
 --************************************************

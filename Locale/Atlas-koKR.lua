@@ -69,6 +69,9 @@ L["ATLAS_STRING_MINLEVEL"] = "최소 레벨"
 L["ATLAS_STRING_MINGEARLEVEL"] = "최소 장비 레벨"
 
 L["ATLAS_OPTIONS_BUTTON"] = "옵션"
+L["ATLAS_OPTIONS_FRAME"] = "Atlas 창"
+L["ATLAS_OPTIONS_FRAME_SMALL"] = "작은 Atlas 창"
+L["ATLAS_OPTIONS_FRAME_LARGE"] = "큰 Atlas 창"
 L["ATLAS_OPTIONS_SHOWBUT"] = "미니맵에 버튼 표시"
 L["ATLAS_OPTIONS_SHOWBUT_TIP"] = "미니맵 주변에 Atlas 버튼을 보입니다."
 L["ATLAS_OPTIONS_SHOWWMBUT"] = "세계 지도 창에 버튼을 표시합니다."
@@ -273,6 +276,12 @@ L["ATLAS_TOGGLE_LOOT"] = "전리품 패널을 켜고 끄려면 우클릭하세�
 --L["Scale and Transparency"] = "Scale and Transparency"
 
 L["Click to open the corresponding World Map"] = "클릭하면 해당 세계 지도가 열립니다"
+L["About"] = "정보"
+L["Options"] = "옵션"
+L["Addon Info"] = "애드온 정보"
+L["CREDITS"] = "제작진"
+L["CREDIT_DESC"] = "이전 제작자, 번역가, 아티스트를 비롯한 다음 기여자들과 모든 후원자분들께 특별히 감사드립니다."
+
 --************************************************
 -- Zone Names, Acronyms, and Common Strings
 --************************************************

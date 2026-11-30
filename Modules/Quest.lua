@@ -58,24 +58,33 @@ function addon:GetQuestTitlebyID(title, id)
 	if not id then
 		return title
 	end
+
 	local questTitle
+	local isCompleted = IsQuestFlaggedCompleted(id)
+
 	if ATLAS_USES_MAINLINE_API then
-		questTitle = GetTitleForQuestID(id) 
-	else 
+		local difficulty, color, colorTag
+
+		questTitle = GetTitleForQuestID(id)
+		difficulty = GetQuestDifficultyLevel(id)
+		color = addon:GetDungeonDifficultyColor(difficulty)
+		colorTag = addon:FormatColor(color)
+
+		if isCompleted then
+			questTitle = colors.labels.GREY.."["..difficulty.."] "..questTitle
+		else
+			questTitle = colorTag.."["..difficulty.."] "..questTitle
+		end
+	else
 		questTitle = GetQuestInfo(id)
+		if isCompleted then
+			questTitle = colors.labels.GREY..questTitle
+		end
 	end
+
 	if not questTitle then
 		return title
 	end
 
-	local isCompleted = IsQuestFlaggedCompleted(id)
-	local difficulty = GetQuestDifficultyLevel(id)
-	local color = addon:GetDungeonDifficultyColor(difficulty)
-	local colorTag = addon:FormatColor(color)
-	if isCompleted then
-		questTitle = colors.labels.GREY.."["..difficulty.."] "..questTitle
-	else
-		questTitle = colorTag.."["..difficulty.."] "..questTitle
-	end
 	return questTitle
 end

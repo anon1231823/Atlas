@@ -69,6 +69,9 @@ L["ATLAS_STRING_MINLEVEL"] = "需要等级"
 L["ATLAS_STRING_MINGEARLEVEL"] = "最低装备等级"
 
 L["ATLAS_OPTIONS_BUTTON"] = "选项"
+L["ATLAS_OPTIONS_FRAME"] = "Atlas 窗口"
+L["ATLAS_OPTIONS_FRAME_SMALL"] = "小型 Atlas 窗口"
+L["ATLAS_OPTIONS_FRAME_LARGE"] = "大型 Atlas 窗口"
 L["ATLAS_OPTIONS_SHOWBUT"] = "在小地图周围显示图标"
 L["ATLAS_OPTIONS_SHOWBUT_TIP"] = "在小地图旁显示 Atlas 按钮。"
 L["ATLAS_OPTIONS_AUTOSEL"] = "自动选择副本地图"
@@ -264,6 +267,12 @@ L["Scale and Transparency"] = "缩放与透明度"
 L["Click to open the corresponding World Map"] = "点击打开对应的世界地图"
 L["Cannot open the AddOns window during combat."] = "战斗中无法打开插件列表窗口。"
 L["AddonList frame is not available."] = "插件列表窗口当前不可用。"
+
+L["About"] = "关于"
+L["Options"] = "选项"
+L["Addon Info"] = "插件信息"
+L["CREDITS"] = "鸣谢"
+L["CREDIT_DESC"] = "特别感谢以下贡献者，包括我们以前的作者、翻译人员、艺术家以及所有其他支持者。"
 
 --************************************************
 -- Zone Names, Acronyms, and Common Strings

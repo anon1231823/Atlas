@@ -72,6 +72,9 @@ L["ATLAS_STRING_MINLEVEL"] = "Nivel mínimo"
 L["ATLAS_STRING_MINGEARLEVEL"] = "Nivel de equipo mínimo"
 
 L["ATLAS_OPTIONS_BUTTON"] = "Opciones"
+L["ATLAS_OPTIONS_FRAME"] = "Ventana de Atlas"
+L["ATLAS_OPTIONS_FRAME_SMALL"] = "Ventana pequeña de Atlas"
+L["ATLAS_OPTIONS_FRAME_LARGE"] = "Ventana grande de Atlas"
 L["ATLAS_OPTIONS_SHOWBUT"] = "Mostrar botón en el minimapa"
 L["ATLAS_OPTIONS_SHOWBUT_TIP"] = "Muestra el botón de Atlas en el minimapa."
 L["ATLAS_OPTIONS_SHOWWMBUT"] = "Mostrar botón en la ventana del mapa del mundo."
@@ -274,6 +277,12 @@ L["ATLAS_REOPEN_LOOT_AGAIN"] = "Por favor, vuelve a abrir la ventana de botín p
 L["Scale and Transparency"] = "Escala y transparencia"
 
 L["Click to open the corresponding World Map"] = "Haz clic para abrir el mapa del mundo correspondiente"
+L["About"] = "Acerca de"
+L["Options"] = "Opciones"
+L["Addon Info"] = "Información del addon"
+L["CREDITS"] = "Créditos"
+L["CREDIT_DESC"] = "Un agradecimiento especial a los siguientes colaboradores, incluidos nuestros antiguos autores, traductores, artistas y todos los demás que nos apoyan."
+
 --************************************************
 -- Zone Names, Acronyms, and Common Strings
 --************************************************

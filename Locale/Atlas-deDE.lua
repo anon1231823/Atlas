@@ -74,6 +74,9 @@ L["ATLAS_STRING_MINLEVEL"] = "Minimale Stufe"
 L["ATLAS_STRING_MINGEARLEVEL"] = "Minimale Ausrüstungsstufe"
 
 L["ATLAS_OPTIONS_BUTTON"] = "Optionen"
+L["ATLAS_OPTIONS_FRAME"] = "Atlas-Fenster"
+L["ATLAS_OPTIONS_FRAME_SMALL"] = "Kleines Atlas-Fenster"
+L["ATLAS_OPTIONS_FRAME_LARGE"] = "Großes Atlas-Fenster"
 L["ATLAS_OPTIONS_SHOWBUT"] = "Minimap-Schalter anzeigen"
 L["ATLAS_OPTIONS_SHOWBUT_TIP"] = "Atlas Minimap-Schalter an der Minimap anzeigen."
 L["ATLAS_OPTIONS_SHOWWMBUT"] = "Button auf dem Weltkartenfenster zeigen."
@@ -183,11 +186,11 @@ L["ATLAS_DDL_LEVEL_80TO85"] = "Instanzen Stufe 80-85"
 L["ATLAS_DDL_LEVEL_85TO90"] = "Instanzen Stufe 85-90"
 L["ATLAS_DDL_LEVEL_90TO100"] = "Instanzen Stufe 90-100"
 L["ATLAS_DDL_LEVEL_100PLUS"] = "Instanzen Stufe 100+"
-L["ATLAS_DDL_LEVEL_100TO110"] = "Instanzen Stufe 100–110"
+L["ATLAS_DDL_LEVEL_100TO110"] = "Instanzen Stufe 100-110"
 L["ATLAS_DDL_LEVEL_110PLUS"] = "Instanzen Stufe 110+"
-L["ATLAS_DDL_LEVEL_110TO120"] = "Instanzen Stufe 110–120"
+L["ATLAS_DDL_LEVEL_110TO120"] = "Instanzen Stufe 110-120"
 L["ATLAS_DDL_LEVEL_120PLUS"] = "Instanzen Stufe 120+"
-L["ATLAS_DDL_LEVEL_120TO130"] = "Instanzen Stufe 120–130"
+L["ATLAS_DDL_LEVEL_120TO130"] = "Instanzen Stufe 120-130"
 L["ATLAS_DDL_LEVEL_130PLUS"] = "Instanzen Stufe 130+"
 -- Retail / new level range
 L["ATLAS_DDL_LEVEL_UNDER30"] = "Instanzen unter Stufe 30"
@@ -262,6 +265,12 @@ L["ATLAS_REOPEN_LOOT_AGAIN"] = "Bitte öffne das Beutefenster zum Neuladen erneu
 --L["Scale and Transparency"] = "Scale and Transparency"
 
 L["Click to open the corresponding World Map"] = "Klicken, um die entsprechende Weltkarte zu öffnen"
+L["About"] = "Über"
+L["Options"] = "Optionen"
+L["Addon Info"] = "Addon-Info"
+L["CREDITS"] = "Mitwirkende"
+L["CREDIT_DESC"] = "Besonderer Dank gilt den folgenden Mitwirkenden, einschließlich unserer früheren Autoren, Übersetzer, Künstler und aller weiteren Unterstützer."
+
 --************************************************
 -- Zone Names, Acronyms, and Common Strings
 --************************************************
