@@ -335,7 +335,7 @@ L["Mythic_Symbol"] = "(M)"
 --Misc strings
 --Symbols
 L["Colon"] = ": " -- The colon symbol to be used in string, ex: "Zone: Firelands
-L["Semicolon"] = " "
+L["Semicolon"] = "; "
 L["L-Parenthesis"] = " ("
 L["R-Parenthesis"] = ") "
 L["Comma"] = ", "

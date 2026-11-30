@@ -311,19 +311,19 @@ L["Midsummer Festival"] = "Огненный солнцеворот"
 L["Heroic_Symbol"] = "(Героик)"
 L["Mythic_Symbol"] = "(Мифик)"
 --Misc strings
-	--Symbols
-	L["Colon"] = ": " -- The colon symbol to be used in string, ex: "Zone: Firelands
-	L["Semicolon"] = "; "
-	L["L-Parenthesis"] = " ("
-	L["R-Parenthesis"] = ") "
-	L["Comma"] = ", "
-	L["Period"] = ". "
-	L["Hyphen"] = " - "
-	L["Slash"] = " / "
-	L["L-SBracket"] = "["
-	L["R-SBracket"] = "]"
-	L["L-DQuote"] = "\""
-	L["R-DQuote"] = "\""
+--Symbols
+L["Colon"] = ": " -- The colon symbol to be used in string, ex: "Zone: Firelands
+L["Semicolon"] = "; "
+L["L-Parenthesis"] = " ("
+L["R-Parenthesis"] = ") "
+L["Comma"] = ", "
+L["Period"] = ". "
+L["Hyphen"] = " - "
+L["Slash"] = " / "
+L["L-SBracket"] = "["
+L["R-SBracket"] = "]"
+L["L-DQuote"] = "\""
+L["R-DQuote"] = "\""
 L["Adult"] = "Взрослый"
 L["AKA"] = "ИК" -- As Known As
 L["Arcane Container"] = "Волшебный контейнер"
