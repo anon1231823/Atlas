@@ -107,6 +107,7 @@
 ---@field RefreshMap fun(self: AtlasAddon, mapID: (string|number)?)
 ---@field RefreshPendingCreatureNames fun(self: AtlasAddon)
 ---@field RefreshPendingItemTitles fun(self: AtlasAddon)
+---@field RefreshQuestTitles fun(self: AtlasAddon, questID: number?): boolean
 ---@field RegisterChatCommand fun(self: AtlasAddon, command: string, handler: function)
 ---@field RegisterModule fun(self: AtlasAddon, moduleKey: string)
 ---@field RegisterModuleOptions fun(self: AtlasAddon, name: string, optionTable: (table|fun(): table), displayName: string?)

@@ -58,7 +58,7 @@ L["ATLAS_SLASH"] = "/atlas"
 L["ATLAS_SLASH_OPTIONS"] = "options"
 
 L["ATLAS_STRING_LOCATION"] = "Location"
-L["ATLAS_STRING_LEVELRANGE"] = "Level Range" 
+L["ATLAS_STRING_LEVELRANGE"] = "Level Range"
 L["ATLAS_STRING_RECLEVELRANGE"] = "Recommended Level"
 L["ATLAS_STRING_PLAYERLIMIT"] = "Player Limit"
 L["ATLAS_STRING_SELECT_CAT"] = "Select Category"
@@ -105,60 +105,15 @@ L["ATLAS_OPTIONS_HEADER_DISPLAY"] = "Display Options"
 L["ATLAS_OPTIONS_HEADER_ADDONCONFIG"] = "Addon Configurations"
 L["ATLAS_OPTIONS_MAXMENUITEMS"] = "Maximum Number of Menu Items"
 L["ATLAS_OPTIONS_MAXMENUITEMS_TIP"] = "Configure the maximum number of dropdown menu items to be displayed before spliting to another menu category."
-L["ATLAS_NO_MODULE_OR_PLUGIN"] = [=[|cffff66ffError:|r
-Atlas can not detect any of map module 
-or plugin installed and enabled.
-Note that Atlas itself is a map browser, 
-you will have to at least install one 
-map module or plugin to browse the maps.]=]
-
-L["ATLAS_NO_MODULE_OR_PLUGIN_NEW"] = [=[|cffffd200Atlas needs a map pack|r
-
-Atlas is a map browser and does not include maps. No enabled map packs or plugins were detected.
-
-For maps of Kalimdor and the Eastern Kingdoms, install this separate addon:
-|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r
-
-Map pack names describe their map content, not the WoW client they support. Choose a download for your WoW version.
-
-If you already installed a map pack, make sure both Atlas and the map pack are enabled in your character's AddOns list.]=]
-
+L["ATLAS_NO_MODULE_OR_PLUGIN"] = "|cffff66ffError:|r\nAtlas can not detect any of map module \nor plugin installed and enabled.\nNote that Atlas itself is a map browser, \nyou will have to at least install one \nmap module or plugin to browse the maps."
+L["ATLAS_NO_MODULE_OR_PLUGIN_NEW"] = "|cffffd200Atlas needs a map pack|r\n\nAtlas is a map browser and does not include maps. No enabled map packs or plugins were detected.\n\nFor maps of Kalimdor and the Eastern Kingdoms, install this separate addon:\n|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r\n\nMap pack names describe their map content, not the WoW client they support. Choose a download for your WoW version.\n\nIf you already installed a map pack, make sure both Atlas and the map pack are enabled in your character's AddOns list."
 L["ATLAS_MAP_PACK_GUIDE"] = "Map Pack Guide"
-
-L["ATLAS_MAP_PACK_GUIDE_TEXT"] = [=[|cffffd2001. Choose a map pack|r
-
-Atlas is a map browser and does not include maps. Install at least one map pack or compatible plugin to browse maps.
-
-Visit the Atlas Map Packs and Plugins page using the address below. It provides links to the available packages, installation instructions, and troubleshooting tips.
-
-For maps of Kalimdor and the Eastern Kingdoms, choose:
-|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r
-This map pack was formerly named Atlas Classic WoW.
-
-|cffffd2002. Choose the download for your WoW version|r
-
-Map pack names describe their map content, not the WoW client they support. Check each project's available files and choose a download compatible with your client and game version.
-
-You only need to install the packages for the maps you want to use.
-
-|cffffd2003. Enable Atlas and the map pack|r
-
-After installing, restart WoW if it is running. In your character's AddOns list, make sure both Atlas and the map pack are enabled.
-
-|cffffd200Still no maps?|r
-
-See the troubleshooting section on the Atlas Map Packs and Plugins page. If you report a problem, include your WoW version, Atlas version, the names and versions of your installed map packs, and any Lua errors.]=]
-
+L["ATLAS_MAP_PACK_GUIDE_TEXT"] = "|cffffd2001. Choose a map pack|r\n\nAtlas is a map browser and does not include maps. Install at least one map pack or compatible plugin to browse maps.\n\nVisit the Atlas Map Packs and Plugins page using the address below. It provides links to the available packages, installation instructions, and troubleshooting tips.\n\nFor maps of Kalimdor and the Eastern Kingdoms, choose:\n|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r\nThis map pack was formerly named Atlas Classic WoW.\n\n|cffffd2002. Choose the download for your WoW version|r\n\nMap pack names describe their map content, not the WoW client they support. Check each project's available files and choose a download compatible with your client and game version.\n\nYou only need to install the packages for the maps you want to use.\n\n|cffffd2003. Enable Atlas and the map pack|r\n\nAfter installing, restart WoW if it is running. In your character's AddOns list, make sure both Atlas and the map pack are enabled.\n\n|cffffd200Still no maps?|r\n\nSee the troubleshooting section on the Atlas Map Packs and Plugins page. If you report a problem, include your WoW version, Atlas version, the names and versions of your installed map packs, and any Lua errors."
 L["ATLAS_MAP_PACK_GUIDE_URL_LABEL"] = "Map pack downloads and installation guide:"
-
 L["ATLAS_MAP_PACK_GUIDE_COPY_HINT"] = "Click the address to select it, then copy and paste it into your browser."
-
 L["ATLAS_BUTTON_CLOSE"] = "Close"
-L["ATLAS_LDB_HINT"] = [=[Left-Click to open Atlas.
-Right-Click for Atlas options.]=]
-L["ATLAS_MINIMAPLDB_HINT"] = [=[Left-Click to open Atlas.
-Right-Click for Atlas options.
-Left-click and drag to move this button.]=]
+L["ATLAS_LDB_HINT"] = "Left-Click to open Atlas.\nRight-Click for Atlas options."
+L["ATLAS_MINIMAPLDB_HINT"] = "Left-Click to open Atlas.\nRight-Click for Atlas options.\nLeft-click and drag to move this button."
 
 L["ATLAS_OPTIONS_CATDD"] = "Sort Instance Maps by:"
 L["ATLAS_DDL_CONTINENT"] = "Continent"	-- Sort Instance Maps by: Continent
@@ -209,6 +164,7 @@ L["ATLAS_DDL_LEVEL_45TO50"] = "Instances Level 45-50"
 L["ATLAS_DDL_LEVEL_45TO60"] = "Instances Level 45-60"
 L["ATLAS_DDL_LEVEL_50TO60"] = "Instances Level 50-60"
 L["ATLAS_DDL_LEVEL_60PLUS"] = "Instances Level 60+"
+
 L["ATLAS_DDL_PARTYSIZE"] = "Party Size"	-- Sort Instance Maps by: Party Size
 L["ATLAS_DDL_PARTYSIZE_5"] = "Instances for 5 Players"
 L["ATLAS_DDL_PARTYSIZE_10"] = "Instances for 10 Players"
@@ -241,48 +197,16 @@ L["ATLAS_SEARCH_UNAVAIL"] = "Search Unavailable"
 
 L["ATLAS_DEP_MSG1"] = "Atlas has detected outdated plugin(s)/module(s)/addon(s)."
 L["ATLAS_DEP_MSG2"] = "It has / They have been disabled for this character."
-L["ATLAS_DEP_MSG3"] = [=[Delete it/them from your AddOns folder and get the latest one installed.
-
-List of outdated plugin(s)/module(s)/addon(s):]=]
-L["ATLAS_DEP_MSG4"] = [=[Once you have the latest ones installed, 
-don't forget to enable them from Addon list.]=]
+L["ATLAS_DEP_MSG3"] = "Delete it/them from your AddOns folder and get the latest one installed.\n\nList of outdated plugin(s)/module(s)/addon(s):"
+L["ATLAS_DEP_MSG4"] = "Once you have the latest ones installed, \ndon't forget to enable them from Addon list."
 L["ATLAS_DEP_OK"] = "Ok"
 
 L["ATLAS_INFO"] = "Atlas Information"
 
-L["ATLAS_INFO_12200"] = [=[Important Notice:
+L["ATLAS_INFO_12200"] = "Important Notice:\n\nDue to the concern of increasing addon file size, we have moved out \nnpart of our dungeon maps and built-in plug-ins into separated addon package.\n\nUsers who download our addons from some of the famous game web sites \nnmay only get our core addon which only include the Atlas core function \nnand the latest WoW expansion maps.\n\nIf you also want to see all the old expansions' maps, and also want all those \nAtlas plug-ins made by us, you have to download and install them separately.\n\nRead below forum topic for more information:\n|cff6666ffhttp://www.atlasmod.com/phpBB3/viewtopic.php?t=1522|cffffffff\n\nOr visit our website to see where to download:\n|cff6666ffhttp://www.atlasmod.com/|cffffffff"
+L["ATLAS_INFO_12201"] = "Please be advised that we have created a new plug-in - |cff6666ffAtlas Scenarios|cffffffff, to \nnprovide the brand-new Scenarios maps introduced in WoW 5.0. \n\nCheck out our web site for more details, and don't forget to download / \ninstall it separately.\n|cff6666ffhttp://www.atlasmod.com/|cffffffff"
 
-Due to the concern of increasing addon file size, we have moved out 
-npart of our dungeon maps and built-in plug-ins into separated addon package.
-
-Users who download our addons from some of the famous game web sites 
-nmay only get our core addon which only include the Atlas core function 
-nand the latest WoW expansion maps.
-
-If you also want to see all the old expansions' maps, and also want all those 
-Atlas plug-ins made by us, you have to download and install them separately.
-
-Read below forum topic for more information:
-|cff6666ffhttp://www.atlasmod.com/phpBB3/viewtopic.php?t=1522|cffffffff
-
-Or visit our website to see where to download:
-|cff6666ffhttp://www.atlasmod.com/|cffffffff]=]
-L["ATLAS_INFO_12201"] = [=[Please be advised that we have created a new plug-in - |cff6666ffAtlas Scenarios|cffffffff, to 
-nprovide the brand-new Scenarios maps introduced in WoW 5.0. 
-
-Check out our web site for more details, and don't forget to download / 
-install it separately.
-|cff6666ffhttp://www.atlasmod.com/|cffffffff]=]
-
-L["ATLAS_MISSING_MODULE"] = [=[Atlas has detected some missing module(s) / plugin(s). 
-
-It could be you had outdated module(s) / plugin(s) which had been disabled by Atlas. 
-If you have now installed all latest ones, go to your addon list to see if all of them have been enabled. 
-
-If you are sure that you don't need those \"missing\" module(s) / plugin(s) and do not want to see this message again, you can go to option panel to disable the notification. 
-
-List of missing module(s) / plugin(s): 
-]=]
+L["ATLAS_MISSING_MODULE"] = "Atlas has detected some missing module(s) / plugin(s). \n\nIt could be you had outdated module(s) / plugin(s) which had been disabled by Atlas. \nIf you have now installed all latest ones, go to your addon list to see if all of them have been enabled. \n\nIf you are sure that you don't need those \\\"missing\\\" module(s) / plugin(s) and do not want to see this message again, you can go to option panel to disable the notification. \n\nList of missing module(s) / plugin(s): \n"
 L["ATLAS_OPEN_ADDON_LIST"] = "Open addon list"
 
 L["ATLAS_OPEN_ACHIEVEMENT"] = "Click to open achievement details."
@@ -304,9 +228,11 @@ L["Cannot open the AddOns window during combat."] = "Cannot open the AddOns wind
 L["AddonList frame is not available."] = "AddonList frame is not available."
 
 L["About"] = "About"
+L["Options"] = "Options"
 L["Addon Info"] = "Addon Info"
 L["CREDITS"] = "Credits"
 L["CREDIT_DESC"] = "Special thanks for the following contributors including our formal authors, translators, artists, and all other supporters."
+
 --************************************************
 -- Zone Names, Acronyms, and Common Strings
 --************************************************
@@ -321,6 +247,7 @@ L["%s Dungeons"] = "%s Dungeons"	-- Legion Dungeons
 L["%s Raids"] = "%s Raids"		-- Legion Raids
 L[" 1/2"] = " 1/2"
 L[" 2/2"] = " 2/2"
+L["Item: "] = "Item: "
 
 --World Events, Festival
 L["Brewfest"] = "Brewfest"
@@ -411,11 +338,7 @@ L["Wave 6"] = "Wave 6"
 L["Wave 10"] = "Wave 10"
 L["Wave 12"] = "Wave 12"
 L["Wave 18"] = "Wave 18"
-L["MapsNotFound"] = [=[The current selected instance does not have a 
-corresponding map image associated with. 
-
-Please make sure you have installed 
-the corresponding Atlas map module(s).]=]
+L["MapsNotFound"] = "The current selected instance does not have a \ncorresponding map image associated with. \n\nPlease make sure you have installed \nthe corresponding Atlas map module(s)."
 L["PossibleMissingModule"] = "It is likely this map is from this module: "
 L["Transport"] = "Transport"
 L["Profile Options"] = "Profile Options"
