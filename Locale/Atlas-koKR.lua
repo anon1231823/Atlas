@@ -296,6 +296,7 @@ L["%s Dungeons"] = "%s 던전"
 L["%s Raids"] = "%s 공격대"
 L[" 1/2"] = " 1/2"
 L[" 2/2"] = " 2/2"
+L["Item: "] = "아이템: "
 
 --World Events, Festival
 L["Brewfest"] = "가을 축제"

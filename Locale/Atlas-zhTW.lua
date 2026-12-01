@@ -319,6 +319,7 @@ L["%s Dungeons"] = "%s地城"		-- Legion Dungeons
 L["%s Raids"] = "%s團隊副本"	-- Legion Raids
 L[" 1/2"] = " 1/2"
 L[" 2/2"] = " 2/2"
+L["Item: "] = "物品："
 
 --World Events, Festival
 L["Brewfest"] = "啤酒節"

@@ -288,6 +288,7 @@ L["%s Dungeons"] = "%s地下城"
 L["%s Raids"] = "%s团队"
 L[" 1/2"] = "1/2"
 L[" 2/2"] = "2/2"
+L["Item: "] = "物品："
 
 --World Events, Festival
 L["Brewfest"] = "美酒节"

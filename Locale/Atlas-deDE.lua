@@ -285,6 +285,7 @@ L["%s Dungeons"] = "%s-Dungeons"
 L["%s Raids"] = "%s-Schlachtzüge"
 L[" 1/2"] = " 1/2"
 L[" 2/2"] = " 2/2"
+L["Item: "] = "Gegenstand: "
 
 --World Events, Festival
 L["Brewfest"] = "Braufest"
