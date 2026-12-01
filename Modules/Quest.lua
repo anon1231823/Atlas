@@ -30,7 +30,8 @@
 local _G = getfenv(0)
 local _, private = ...
 ---@cast private AtlasNamespace
-local pairs, ipairs, next, type = _G.pairs, _G.ipairs, _G.next, _G.type
+local pairs, ipairs, type = _G.pairs, _G.ipairs, _G.type
+local tremove = _G.table.remove
 local C_QuestLog = _G.C_QuestLog
 local C_Timer = _G.C_Timer
 local IsQuestFlaggedCompleted = C_QuestLog.IsQuestFlaggedCompleted
@@ -49,9 +50,23 @@ local colors = private.constants.colors
 -- Map data files build their quest rows while they load, which is before the
 -- quest cache and the player data are ready on a fresh login. The difficulty
 -- read at that time is not reliable (it often comes back as 1), so every built
--- row is tracked and rebuilt once the real data is available.
--- trackedQuests[questID][renderedText] = fallbackTitle
----@type table<number, table<string, string>>
+-- quest text is bound to its own map row and rebuilt once the real data is
+-- available.
+--
+-- Quest texts waiting to be bound to a map row, in the order they were built.
+-- Keeping the order lets quests sharing the same title (e.g. the Alliance and
+-- Horde versions) be bound to their own rows.
+---@type { id: number, text: string, fallback: string? }[]
+local pendingQuests = {}
+local hasNewPending = false
+-- Map rows bound to a quest. Only the quest part (between prefix and suffix)
+-- of the row is ever rewritten, so other text on the same row, or other rows
+-- containing the same words (e.g. an item with the same name), stay untouched.
+---@type { entry: table, id: number, text: string, fallback: string?, prefix: string, suffix: string }[]
+local boundRows = {}
+---@type table<table, boolean>
+local boundEntries = {}
+---@type table<number, boolean>
 local trackedQuests = {}
 local playerReady = false
 local refreshScheduled = false
@@ -129,60 +144,79 @@ function addon:GetQuestTitlebyID(title, id)
 		return title
 	end
 
-	trackedQuests[id] = trackedQuests[id] or {}
-	trackedQuests[id][questTitle] = title or ""
+	trackedQuests[id] = true
+	pendingQuests[#pendingQuests + 1] = { id = id, text = questTitle, fallback = title }
+	hasNewPending = true
 
 	return questTitle
 end
 
--- Rebuilds the tracked quest rows inside the already built map data.
+-- Binds the pending quest texts to the map rows that contain them.
+-- Quest rows only carry their text, while item and other ID based rows keep
+-- their ID in the 2nd field, so those rows are never taken as quest rows.
+local function bindPendingQuests()
+	if (not hasNewPending) then
+		return
+	end
+	hasNewPending = false
+
+	for _, map in pairs(AtlasMaps) do
+		if (not pendingQuests[1]) then
+			return
+		end
+		if (type(map) == "table") then
+			for _, entry in ipairs(map) do
+				if (type(entry) == "table" and type(entry[1]) == "string" and entry[2] == nil and not boundEntries[entry]) then
+					for i = 1, #pendingQuests do
+						local pending = pendingQuests[i]
+						local first, last = entry[1]:find(pending.text, 1, true)
+						if (first) then
+							boundRows[#boundRows + 1] = {
+								entry = entry,
+								id = pending.id,
+								text = pending.text,
+								fallback = pending.fallback,
+								prefix = entry[1]:sub(1, first - 1),
+								suffix = entry[1]:sub(last + 1),
+							}
+							boundEntries[entry] = true
+							tremove(pendingQuests, i)
+							break
+						end
+					end
+				end
+			end
+		end
+	end
+end
+
+-- Rebuilds the bound quest rows inside the already built map data.
 -- Returns true when at least one row has changed.
 ---@param questID number?
 ---@return boolean
 function addon:RefreshQuestTitles(questID)
-	if (not next(trackedQuests)) then
-		return false
-	end
-
-	-- Collect only the texts that have really changed, so the map data is
-	-- scanned only when needed
-	local replacements = {}
-	local hasReplacement = false
-	for id, rendered in pairs(trackedQuests) do
-		if (not questID or id == questID) then
-			-- Do not add keys to the table while traversing it
-			local changed = {}
-			for oldText, fallback in pairs(rendered) do
-				local newText = buildQuestTitle(fallback ~= "" and fallback or nil, id)
-				if (newText and newText ~= oldText) then
-					changed[oldText] = newText
-				end
-			end
-			for oldText, newText in pairs(changed) do
-				rendered[newText] = rendered[oldText]
-				rendered[oldText] = nil
-				replacements[oldText] = newText
-				hasReplacement = true
-			end
-		end
-	end
-	if (not hasReplacement) then
-		return false
-	end
+	bindPendingQuests()
 
 	local updated = false
-	for _, map in pairs(AtlasMaps) do
-		if (type(map) == "table") then
-			for _, entry in ipairs(map) do
-				if (type(entry) == "table" and type(entry[1]) == "string") then
-					for oldText, newText in pairs(replacements) do
-						local first, last = entry[1]:find(oldText, 1, true)
-						if (first) then
-							entry[1] = entry[1]:sub(1, first - 1)..newText..entry[1]:sub(last + 1)
-							updated = true
-							break
-						end
+	for _, row in ipairs(boundRows) do
+		if (not questID or row.id == questID) then
+			local newText = buildQuestTitle(row.fallback, row.id)
+			if (newText and newText ~= row.text) then
+				local entry = row.entry
+				-- Another module may have changed the row text, find the quest part again
+				if (entry[1] ~= row.prefix..row.text..row.suffix) then
+					local first, last = entry[1]:find(row.text, 1, true)
+					if (first) then
+						row.prefix = entry[1]:sub(1, first - 1)
+						row.suffix = entry[1]:sub(last + 1)
+					else
+						newText = nil
 					end
+				end
+				if (newText) then
+					entry[1] = row.prefix..newText..row.suffix
+					row.text = newText
+					updated = true
 				end
 			end
 		end
