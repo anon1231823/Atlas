@@ -1253,6 +1253,8 @@ function addon:RefreshMap(mapID)
 			AtlasEJLootFrame:Hide()
 		end
 	end
+	-- Quest difficulty and completion may have changed since the map data was built
+	addon:RefreshQuestTitles()
 	addon:UpdateMapContent(zoneID, base)
 
 	ATLAS_DATA = base

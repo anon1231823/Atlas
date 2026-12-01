@@ -83,6 +83,9 @@ L["ATLAS_OPTIONS_RCLICK_TIP"] = "Atlas 창에서 우클릭하면 WoW 세계 지�
 L["ATLAS_OPTIONS_RESETPOS"] = "초기화 위치"
 L["ATLAS_OPTIONS_ACRONYMS"] = "약어 표시"
 L["ATLAS_OPTIONS_ACRONYMS_TIP"] = "지도 상세에 인스턴스의 약어를 표시합니다."
+L["ATLAS_OPTIONS_FRAME"] = "Atlas 창"
+L["ATLAS_OPTIONS_FRAME_SMALL"] = "작은 Atlas 창"
+L["ATLAS_OPTIONS_FRAME_LARGE"] = "큰 Atlas 창"
 L["ATLAS_OPTIONS_SCALE"] = "Atlas 프레임 크기"
 L["ATLAS_OPTIONS_BOSS_DESC"] = "가능한 경우 보스 설명 표시"
 L["ATLAS_OPTIONS_BOSS_POTRAIT"] = "가능한 경우 보스 초상화 표시"
@@ -102,60 +105,20 @@ L["ATLAS_OPTIONS_HEADER_DISPLAY"] = "표시 옵션"
 L["ATLAS_OPTIONS_HEADER_ADDONCONFIG"] = "애드온 구성"
 L["ATLAS_OPTIONS_MAXMENUITEMS"] = "최대 메뉴 항목 수"
 L["ATLAS_OPTIONS_MAXMENUITEMS_TIP"] = "다른 메뉴 범주로 나누기 전에 표시할 최대 드롭다운 메뉴 항목 수를 설정합니다."
-L["ATLAS_NO_MODULE_OR_PLUGIN"] = [=[|cffff66ff오류:|r
-Atlas는 설치 및 활성화 된 맵 모듈 또는 
-플러그인을 감지 할 수 없습니다.
-Atlas 자체는 맵 브라우저이므로 맵을 
-찾아 보려면 최소한 하나의 맵 모듈 또는 
-플러그인을 설치해야 합니다.]=]
-
-L["ATLAS_NO_MODULE_OR_PLUGIN_NEW"] = [=[|cffffd200Atlas에 지도 팩이 필요합니다|r
-
-Atlas는 지도 뷰어이며, 지도 자체는 포함되어 있지 않습니다. 활성화된 지도 팩이나 플러그인을 찾을 수 없습니다.
-
-칼림도어와 동부 왕국의 지도를 보려면 다음 애드온을 별도로 설치하세요:
-|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r
-
-지도 팩의 이름은 포함된 지도 콘텐츠를 나타내며, 지원하는 WoW 클라이언트를 의미하지 않습니다. 사용 중인 WoW 버전에 맞는 파일을 다운로드하세요.
-
-이미 지도 팩을 설치했다면, 현재 캐릭터의 애드온 목록에서 Atlas와 지도 팩이 모두 활성화되어 있는지 확인하세요.]=]
-L["ATLAS_MAP_PACK_GUIDE_TEXT"] = [=[|cffffd2001. 지도 팩 선택|r
-
-Atlas는 지도 뷰어이며, 지도 자체는 포함되어 있지 않습니다. 지도를 보려면 지도 팩이나 호환되는 플러그인을 하나 이상 별도로 설치해야 합니다.
-
-아래 주소를 사용하여 "Atlas Map Packs and Plugins" 페이지를 방문하세요. 사용 가능한 패키지의 다운로드 링크, 설치 방법 및 문제 해결 안내를 확인할 수 있습니다.
-
-칼림도어와 동부 왕국의 지도를 보려면 다음 지도 팩을 선택하세요:
-|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r
-이 지도 팩의 이전 이름은 Atlas Classic WoW입니다.
-
-|cffffd2002. 사용 중인 WoW 버전에 맞는 파일 선택|r
-
-지도 팩의 이름은 포함된 지도 콘텐츠를 나타내며, 지원하는 WoW 클라이언트를 의미하지 않습니다. 각 프로젝트에서 제공하는 파일을 확인하고 사용 중인 클라이언트 및 게임 버전과 호환되는 파일을 다운로드하세요.
-
-사용하려는 지도가 포함된 패키지만 설치하면 됩니다.
-
-|cffffd2003. Atlas와 지도 팩 활성화|r
-
-설치 중 WoW가 실행되고 있었다면 설치 후 게임을 다시 시작하세요. 현재 캐릭터의 애드온 목록에서 Atlas와 지도 팩이 모두 활성화되어 있는지 확인하세요.
-
-|cffffd200여전히 지도가 보이지 않나요?|r
-
-"Atlas Map Packs and Plugins" 페이지의 문제 해결 항목을 확인하세요. 문제를 제보할 때는 WoW 버전, Atlas 버전, 설치한 지도 팩의 이름과 버전, 그리고 Lua 오류 메시지를 함께 알려 주세요.]=]
-
+L["ATLAS_NO_MODULE_OR_PLUGIN"] = "|cffff66ff오류:|r\nAtlas는 설치 및 활성화 된 맵 모듈 또는 \n플러그인을 감지 할 수 없습니다.\nAtlas 자체는 맵 브라우저이므로 맵을 \n찾아 보려면 최소한 하나의 맵 모듈 또는 \n플러그인을 설치해야 합니다."
+L["ATLAS_NO_MODULE_OR_PLUGIN_NEW"] = "|cffffd200Atlas에 지도 팩이 필요합니다|r\n\nAtlas는 지도 뷰어이며, 지도 자체는 포함되어 있지 않습니다. 활성화된 지도 팩이나 플러그인을 찾을 수 없습니다.\n\n칼림도어와 동부 왕국의 지도를 보려면 다음 애드온을 별도로 설치하세요:\n|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r\n\n지도 팩의 이름은 포함된 지도 콘텐츠를 나타내며, 지원하는 WoW 클라이언트를 의미하지 않습니다. 사용 중인 WoW 버전에 맞는 파일을 다운로드하세요.\n\n이미 지도 팩을 설치했다면, 현재 캐릭터의 애드온 목록에서 Atlas와 지도 팩이 모두 활성화되어 있는지 확인하세요."
+--L["ATLAS_MAP_PACK_GUIDE"] = "Map Pack Guide"
+L["ATLAS_MAP_PACK_GUIDE_TEXT"] = "|cffffd2001. 지도 팩 선택|r\n\nAtlas는 지도 뷰어이며, 지도 자체는 포함되어 있지 않습니다. 지도를 보려면 지도 팩이나 호환되는 플러그인을 하나 이상 별도로 설치해야 합니다.\n\n아래 주소를 사용하여 \"Atlas Map Packs and Plugins\" 페이지를 방문하세요. 사용 가능한 패키지의 다운로드 링크, 설치 방법 및 문제 해결 안내를 확인할 수 있습니다.\n\n칼림도어와 동부 왕국의 지도를 보려면 다음 지도 팩을 선택하세요:\n|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r\n이 지도 팩의 이전 이름은 Atlas Classic WoW입니다.\n\n|cffffd2002. 사용 중인 WoW 버전에 맞는 파일 선택|r\n\n지도 팩의 이름은 포함된 지도 콘텐츠를 나타내며, 지원하는 WoW 클라이언트를 의미하지 않습니다. 각 프로젝트에서 제공하는 파일을 확인하고 사용 중인 클라이언트 및 게임 버전과 호환되는 파일을 다운로드하세요.\n\n사용하려는 지도가 포함된 패키지만 설치하면 됩니다.\n\n|cffffd2003. Atlas와 지도 팩 활성화|r\n\n설치 중 WoW가 실행되고 있었다면 설치 후 게임을 다시 시작하세요. 현재 캐릭터의 애드온 목록에서 Atlas와 지도 팩이 모두 활성화되어 있는지 확인하세요.\n\n|cffffd200여전히 지도가 보이지 않나요?|r\n\n\"Atlas Map Packs and Plugins\" 페이지의 문제 해결 항목을 확인하세요. 문제를 제보할 때는 WoW 버전, Atlas 버전, 설치한 지도 팩의 이름과 버전, 그리고 Lua 오류 메시지를 함께 알려 주세요."
 L["ATLAS_MAP_PACK_GUIDE_URL_LABEL"] = "지도 팩 다운로드 및 설치 안내:"
-
 L["ATLAS_MAP_PACK_GUIDE_COPY_HINT"] = "주소를 클릭하여 선택한 다음 복사해서 브라우저에 붙여 넣으세요."
-
 L["ATLAS_BUTTON_CLOSE"] = "닫기"
-L["ATLAS_LDB_HINT"] = [=[좌클릭 - Atlas 열기.
-우클릭 - Atlas 옵션.]=]
-L["ATLAS_MINIMAPLDB_HINT"] = [=[좌클릭은 Atlas 열기.
-우클릭은 Atlas 옵션.
-좌클릭 끌기는 이 버튼 이동. ]=]
+L["ATLAS_LDB_HINT"] = "좌클릭 - Atlas 열기.\n우클릭 - Atlas 옵션."
+L["ATLAS_MINIMAPLDB_HINT"] = "좌클릭은 Atlas 열기.\n우클릭은 Atlas 옵션.\n좌클릭 끌기는 이 버튼 이동. "
 
 L["ATLAS_OPTIONS_CATDD"] = "인스턴스 지도 정렬 방식:"
 L["ATLAS_DDL_CONTINENT"] = "대륙"
+
+-- Continent
 L["ATLAS_DDL_CONTINENT_EASTERN"] = "동부 왕국 인스턴스"
 L["ATLAS_DDL_CONTINENT_KALIMDOR"] = "칼림도어 인스턴스"
 L["ATLAS_DDL_CONTINENT_OUTLAND"] = "아웃랜드 인스턴스"
@@ -169,6 +132,10 @@ L["ATLAS_DDL_CONTINENT_BROKENISLES2"] = "부서진 섬 공격대"
 L["ATLAS_DDL_CONTINENT_KULTIRAS"] = "쿨 티라스 인스턴스"
 L["ATLAS_DDL_CONTINENT_ZANDALAR"] = "잔달라 인스턴스"
 L["ATLAS_DDL_CONTINENT_NAZJATAR"] = "나즈자타 인스턴스"
+--L["ATLAS_DDL_CONTINENT_DRAGONISLES"] = "Dragon Isles Instances"
+--L["ATLAS_DDL_CONTINENT_KHAZALGAR"] = "Khaz Algar Instances"
+
+-- Level
 L["ATLAS_DDL_LEVEL"] = "레벨"
 -- BCC / prior to new level range
 L["ATLAS_DDL_LEVEL_10TO20"] = "인스턴스 레벨 10-20"
@@ -197,10 +164,13 @@ L["ATLAS_DDL_LEVEL_45TO50"] = "인스턴스 레벨 45-50"
 L["ATLAS_DDL_LEVEL_45TO60"] = "인스턴스 레벨 45-60"
 L["ATLAS_DDL_LEVEL_50TO60"] = "인스턴스 레벨 50-60"
 L["ATLAS_DDL_LEVEL_60PLUS"] = "인스턴스 레벨 60+"
+
 L["ATLAS_DDL_PARTYSIZE"] = "파티 크기"
 L["ATLAS_DDL_PARTYSIZE_5"] = "5인 인스턴스"
 L["ATLAS_DDL_PARTYSIZE_10"] = "10인 인스턴스"
 L["ATLAS_DDL_PARTYSIZE_20TO40"] = "20-40인 인스턴스"
+
+-- Expansion
 L["ATLAS_DDL_EXPANSION"] = "확장"
 L["ATLAS_DDL_EXPANSION_OLD"] = "구세계 인스턴스"
 L["ATLAS_DDL_EXPANSION_BC"] = "불타는 성전 인스턴스"
@@ -213,49 +183,30 @@ L["ATLAS_DDL_EXPANSION_LEGION1"] = "군단 던전"
 L["ATLAS_DDL_EXPANSION_LEGION2"] = "군단 공격대"
 L["ATLAS_DDL_EXPANSION_BFA"] = "격전의 아제로스 인스턴스"
 L["ATLAS_DDL_EXPANSION_SHADOWLANDS"] = "어둠땅 인스턴스"
+--L["ATLAS_DDL_EXPANSION_DRAGONFLIGHT"] = "Dragonflight Instances"
+--L["ATLAS_DDL_EXPANSION_THEWARWITHIN"] = "The War Within Instances"
+--L["ATLAS_DDL_EXPANSION_MIDNIGHT"] = "Midnight Instances"
+
 L["ATLAS_DDL_TYPE"] = "유형"
 L["ATLAS_DDL_TYPE_INSTANCE"] = "인스턴스"
 L["ATLAS_DDL_TYPE_ENTRANCE"] = "입구"
+
 L["ATLAS_INSTANCE_BUTTON"] = "인스턴스"
 L["ATLAS_ENTRANCE_BUTTON"] = "입구"
 L["ATLAS_SEARCH_UNAVAIL"] = "검색 불가"
 
 L["ATLAS_DEP_MSG1"] = "Atlas가 오래된 모듈을 감지했습니다."
 L["ATLAS_DEP_MSG2"] = "이 캐릭터에 대해서 비활성화됨."
-L["ATLAS_DEP_MSG3"] = [=[AddOns 폴더에서 파일을 삭제하고 최신 버전을 설치하세요.
-
-오래된 플러그인/모듈/애드온 목록:]=]
+L["ATLAS_DEP_MSG3"] = "AddOns 폴더에서 파일을 삭제하고 최신 버전을 설치하세요.\n\n오래된 플러그인/모듈/애드온 목록:"
 L["ATLAS_DEP_MSG4"] = "최신 버전을 설치했으면 애드온 목록에서 최신 버전을 활성화해야 합니다."
 L["ATLAS_DEP_OK"] = "확인"
+
 L["ATLAS_INFO"] = "Atlas 정보"
 
-L["ATLAS_INFO_12200"] = [=[중요 공지:
+L["ATLAS_INFO_12200"] = "중요 공지:\n\n애드온 파일의 크기가 증가함에 따라, 던전 지도 및 내부 플러그인을 별도의 애드온 패키지로 옮겼습니다.\n\n유명 게임 웹사이트에서 애드온을 다운로드 받으신 분들은\nAtlas의 핵심 기능과 WoW의 가장 최근 확장팩 지도만을 포함하고 있는 코어 애드온 만을 받으셨을 수 있습니다.\n\n만약 옛 확장팩의 지도 또는 Atlas의 모든 플러그인을 사용하고 싶으신 분들은 별도의 애드온을 설치하셔야 합니다.\n\n어디서 받는지 확인하시려면 다음 웹페이지를 확인하시거나:\n|cff6666ffhttp://www.atlasmod.com/phpBB3/viewtopic.php?t=1522|cffffffff\n\nAtlas 홈페이지를 방문하십시요:\n|cff6666ffhttp://www.atlasmod.com/|cffffffff"
+L["ATLAS_INFO_12201"] = "[Wow 5.0에서 추가된 새로운 시나리오 지도를 제공하기 위해, 새로운 플러그인 - |cff6666ffAtlas Scenarios|cffffffff 를 제작하였습니다.\n\nAtlas 홈페이지에서 더 자세한 사항을 확인하시고, 플러그인을 따로 다운로드 / 설치 하는것을 잊지 마십시오.\n|cff6666ffhttp://www.atlasmod.com/|cffffffff"
 
-애드온 파일의 크기가 증가함에 따라, 던전 지도 및 내부 플러그인을 별도의 애드온 패키지로 옮겼습니다.
-
-유명 게임 웹사이트에서 애드온을 다운로드 받으신 분들은
-Atlas의 핵심 기능과 WoW의 가장 최근 확장팩 지도만을 포함하고 있는 코어 애드온 만을 받으셨을 수 있습니다.
-
-만약 옛 확장팩의 지도 또는 Atlas의 모든 플러그인을 사용하고 싶으신 분들은 별도의 애드온을 설치하셔야 합니다.
-
-어디서 받는지 확인하시려면 다음 웹페이지를 확인하시거나:
-|cff6666ffhttp://www.atlasmod.com/phpBB3/viewtopic.php?t=1522|cffffffff
-
-Atlas 홈페이지를 방문하십시요:
-|cff6666ffhttp://www.atlasmod.com/|cffffffff]=]
-L["ATLAS_INFO_12201"] = [=[[Wow 5.0에서 추가된 새로운 시나리오 지도를 제공하기 위해, 새로운 플러그인 - |cff6666ffAtlas Scenarios|cffffffff 를 제작하였습니다.
-
-Atlas 홈페이지에서 더 자세한 사항을 확인하시고, 플러그인을 따로 다운로드 / 설치 하는것을 잊지 마십시오.
-|cff6666ffhttp://www.atlasmod.com/|cffffffff]=]
-
-L["ATLAS_MISSING_MODULE"] = [=[Atlas가 일부 빠진 모듈 / 플러그인을 감지했습니다.  
-
-Atlas에 의해 중지된 오래된 모듈 / 플러그인일 수 있습니다. 
-막 최신 버전을 모두 설치한 경우, 모두 활성화되어 있는지 확인하기 위해 애드온 목록으로 이동하세요. 
-
-이런 "빠진" 모듈 / 플러그인이 필요하지 않고 이 메시지를 다시 보고싶지 않은 경우, 알림을 중지하기 위해 옵션 패널로 이동할 수 있습니다. 
-
-빠진 모듈 / 플러그인 목록:]=]
+L["ATLAS_MISSING_MODULE"] = "Atlas가 일부 빠진 모듈 / 플러그인을 감지했습니다.  \n\nAtlas에 의해 중지된 오래된 모듈 / 플러그인일 수 있습니다. \n막 최신 버전을 모두 설치한 경우, 모두 활성화되어 있는지 확인하기 위해 애드온 목록으로 이동하세요. \n\n이런 \"빠진\" 모듈 / 플러그인이 필요하지 않고 이 메시지를 다시 보고싶지 않은 경우, 알림을 중지하기 위해 옵션 패널로 이동할 수 있습니다. \n\n빠진 모듈 / 플러그인 목록:"
 L["ATLAS_OPEN_ADDON_LIST"] = "애드온 목록 열기"
 
 L["ATLAS_OPEN_ACHIEVEMENT"] = "상세 업적을 열려면 클릭하세요."
@@ -273,6 +224,15 @@ L["ATLAS_TOGGLE_LOOT"] = "전리품 패널을 켜고 끄려면 우클릭하세�
 --L["Scale and Transparency"] = "Scale and Transparency"
 
 L["Click to open the corresponding World Map"] = "클릭하면 해당 세계 지도가 열립니다"
+--L["Cannot open the AddOns window during combat."] = "Cannot open the AddOns window during combat."
+--L["AddonList frame is not available."] = "AddonList frame is not available."
+
+L["About"] = "정보"
+L["Options"] = "옵션"
+L["Addon Info"] = "애드온 정보"
+L["CREDITS"] = "제작진"
+L["CREDIT_DESC"] = "이전 제작자, 번역가, 아티스트를 비롯한 다음 기여자들과 모든 후원자분들께 특별히 감사드립니다."
+
 --************************************************
 -- Zone Names, Acronyms, and Common Strings
 --************************************************
@@ -287,6 +247,7 @@ L["%s Dungeons"] = "%s 던전"
 L["%s Raids"] = "%s 공격대"
 L[" 1/2"] = " 1/2"
 L[" 2/2"] = " 2/2"
+L["Item: "] = "아이템: "
 
 --World Events, Festival
 L["Brewfest"] = "가을 축제"
@@ -299,7 +260,7 @@ L["Midsummer Festival"] = "한여름 불꽃축제"
 L["Heroic_Symbol"] = "(영)"
 L["Mythic_Symbol"] = "(신)"
 --Misc strings
-	--Symbols
+--Symbols
 L["Colon"] = ":"
 L["Semicolon"] = "; "
 L["L-Parenthesis"] = " ("
@@ -377,9 +338,7 @@ L["Wave 6"] = "6 웨이브"
 L["Wave 10"] = "10 웨이브"
 L["Wave 12"] = "12 웨이브"
 L["Wave 18"] = "18 웨이브"
-L["MapsNotFound"] = [=[현재 선택된 던전에 해당하는 지도 이미지가 없습니다.
-
-관련 Atlas 지도 모듈을 설치했는지 확인 바랍니다.]=]
+L["MapsNotFound"] = "현재 선택된 던전에 해당하는 지도 이미지가 없습니다.\n\n관련 Atlas 지도 모듈을 설치했는지 확인 바랍니다."
 L["PossibleMissingModule"] = "이 지도는 다음 모듈에 있습니다:"
 L["Transport"] = "운송"
 L["Profile Options"] = "프로필 옵션"
@@ -420,3 +379,4 @@ L["Andormu <Keepers of Time>"] = "안도르무 <시간의 수호자>"
 L["Nozari <Keepers of Time>"] = "노자리 <시간의 수호자>"
 L["Anachronos <Keepers of Time>"] = "아나크로노스 <시간의 수호자>"
 end
+

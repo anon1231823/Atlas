@@ -10,6 +10,12 @@
 
 ## Change Log
 
+### v1.55.00 (Dec. 01, 2026)
+
+- Added support for the latest World of Warcraft patch 12.1.7
+- Quest module now will not try to get quest's difficulty level if it's not available, especially for classic wow
+- Fixed quest difficulty level showing as 1, with the wrong difficulty color, after a fresh login (it was only correct after /reload). Quest titles are now refreshed once the quest data is available, and also update after leveling up or turning in a quest
+
 ### v1.54.07 (Nov. 12, 2026)
 
 - Added Factions module to retire the LibBabble-Faction-3.0 dependency. Will still keep it for backward compatibility until next major release
