@@ -69,9 +69,6 @@ L["ATLAS_STRING_MINLEVEL"] = "Nível Mínimo"
 L["ATLAS_STRING_MINGEARLEVEL"] = "Nível Mínimo de Equipamento"
 
 L["ATLAS_OPTIONS_BUTTON"] = "Opções"
-L["ATLAS_OPTIONS_FRAME"] = "Janela do Atlas"
-L["ATLAS_OPTIONS_FRAME_SMALL"] = "Janela pequena do Atlas"
-L["ATLAS_OPTIONS_FRAME_LARGE"] = "Janela grande do Atlas"
 L["ATLAS_OPTIONS_SHOWBUT"] = "Mostrar Botão no Minimapa"
 L["ATLAS_OPTIONS_SHOWBUT_TIP"] = "Mostrar botão do Atlas ao redor do minimapa"
 L["ATLAS_OPTIONS_SHOWWMBUT"] = "Mostrar Botão na janela do Mapa-Múndi"
@@ -86,6 +83,9 @@ L["ATLAS_OPTIONS_RCLICK_TIP"] = "Ativar o clique com o botão direito na janela 
 L["ATLAS_OPTIONS_RESETPOS"] = "Recarregar posição"
 L["ATLAS_OPTIONS_ACRONYMS"] = "Exibir Siglas"
 L["ATLAS_OPTIONS_ACRONYMS_TIP"] = "Exibe a sigla da instância nos detalhes do mapa"
+L["ATLAS_OPTIONS_FRAME"] = "Janela do Atlas"
+L["ATLAS_OPTIONS_FRAME_SMALL"] = "Janela pequena do Atlas"
+L["ATLAS_OPTIONS_FRAME_LARGE"] = "Janela grande do Atlas"
 L["ATLAS_OPTIONS_SCALE"] = "Escala da Janela do Atlas"
 L["ATLAS_OPTIONS_BOSS_DESC"] = "Mostre a descrição do Chefe quando dsiponível"
 L["ATLAS_OPTIONS_BOSS_POTRAIT"] = "Exibir o retrato do chefe quando disponível"
@@ -106,55 +106,19 @@ L["ATLAS_OPTIONS_HEADER_ADDONCONFIG"] = "Configurações do Addon"
 L["ATLAS_OPTIONS_MAXMENUITEMS"] = "Número Máximo de Itens do Menu"
 L["ATLAS_OPTIONS_MAXMENUITEMS_TIP"] = "Configure o número máximo de itens do menu suspenso a serem exibidos antes de dividir em outra categoria de menu"
 L["ATLAS_NO_MODULE_OR_PLUGIN"] = "|cffff66ffErro:|r O Atlas não conseguiu detectar nenhum módulo ou plugin de mapa instalado e ativado. Note que o próprio Atlas é apenas um navegador de mapas; você precisará instalar pelo menos um módulo ou plugin de mapa para poder visualizar os mapas."
-
-L["ATLAS_NO_MODULE_OR_PLUGIN_NEW"] = [=[|cffffd200O Atlas precisa de um pacote de mapas|r
-
-O Atlas é um visualizador de mapas e não inclui mapas. Nenhum pacote de mapas ou plugin ativado foi detectado.
-
-Para visualizar mapas de Kalimdor e dos Reinos do Leste, instale este addon separadamente:
-|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r
-
-Os nomes dos pacotes de mapas descrevem os mapas incluídos, não o cliente do WoW com o qual são compatíveis. Escolha o arquivo adequado para a sua versão do WoW.
-
-Se você já instalou um pacote de mapas, verifique se tanto o Atlas quanto o pacote estão ativados na lista de addons do seu personagem.]=]
-
-L["ATLAS_MAP_PACK_GUIDE_TEXT"] = [=[|cffffd2001. Escolha um pacote de mapas|r
-
-O Atlas é um visualizador de mapas e não inclui mapas. Instale pelo menos um pacote de mapas ou plugin compatível para visualizar mapas.
-
-Acesse a página "Atlas Map Packs and Plugins" usando o endereço abaixo. Lá você encontrará links para baixar os pacotes disponíveis, instruções de instalação e dicas para solucionar problemas.
-
-Para visualizar mapas de Kalimdor e dos Reinos do Leste, escolha:
-|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r
-Este pacote de mapas se chamava anteriormente Atlas Classic WoW.
-
-|cffffd2002. Escolha o download adequado para sua versão do WoW|r
-
-Os nomes dos pacotes de mapas descrevem os mapas incluídos, não o cliente do WoW com o qual são compatíveis. Confira os arquivos disponíveis de cada projeto e escolha um download compatível com seu cliente e sua versão do jogo.
-
-Você só precisa instalar os pacotes que contêm os mapas que deseja usar.
-
-|cffffd2003. Ative o Atlas e o pacote de mapas|r
-
-Se o WoW estiver em execução durante a instalação, reinicie o jogo ao terminar. Na lista de addons do seu personagem, verifique se tanto o Atlas quanto o pacote de mapas estão ativados.
-
-|cffffd200Os mapas ainda não aparecem?|r
-
-Consulte a seção de solução de problemas na página "Atlas Map Packs and Plugins". Ao relatar um problema, informe sua versão do WoW, a versão do Atlas, os nomes e as versões dos pacotes de mapas instalados e quaisquer mensagens de erro de Lua.]=]
-
+L["ATLAS_NO_MODULE_OR_PLUGIN_NEW"] = "|cffffd200O Atlas precisa de um pacote de mapas|r\n\nO Atlas é um visualizador de mapas e não inclui mapas. Nenhum pacote de mapas ou plugin ativado foi detectado.\n\nPara visualizar mapas de Kalimdor e dos Reinos do Leste, instale este addon separadamente:\n|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r\n\nOs nomes dos pacotes de mapas descrevem os mapas incluídos, não o cliente do WoW com o qual são compatíveis. Escolha o arquivo adequado para a sua versão do WoW.\n\nSe você já instalou um pacote de mapas, verifique se tanto o Atlas quanto o pacote estão ativados na lista de addons do seu personagem."
+--L["ATLAS_MAP_PACK_GUIDE"] = "Map Pack Guide"
+L["ATLAS_MAP_PACK_GUIDE_TEXT"] = "|cffffd2001. Escolha um pacote de mapas|r\n\nO Atlas é um visualizador de mapas e não inclui mapas. Instale pelo menos um pacote de mapas ou plugin compatível para visualizar mapas.\n\nAcesse a página \"Atlas Map Packs and Plugins\" usando o endereço abaixo. Lá você encontrará links para baixar os pacotes disponíveis, instruções de instalação e dicas para solucionar problemas.\n\nPara visualizar mapas de Kalimdor e dos Reinos do Leste, escolha:\n|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r\nEste pacote de mapas se chamava anteriormente Atlas Classic WoW.\n\n|cffffd2002. Escolha o download adequado para sua versão do WoW|r\n\nOs nomes dos pacotes de mapas descrevem os mapas incluídos, não o cliente do WoW com o qual são compatíveis. Confira os arquivos disponíveis de cada projeto e escolha um download compatível com seu cliente e sua versão do jogo.\n\nVocê só precisa instalar os pacotes que contêm os mapas que deseja usar.\n\n|cffffd2003. Ative o Atlas e o pacote de mapas|r\n\nSe o WoW estiver em execução durante a instalação, reinicie o jogo ao terminar. Na lista de addons do seu personagem, verifique se tanto o Atlas quanto o pacote de mapas estão ativados.\n\n|cffffd200Os mapas ainda não aparecem?|r\n\nConsulte a seção de solução de problemas na página \"Atlas Map Packs and Plugins\". Ao relatar um problema, informe sua versão do WoW, a versão do Atlas, os nomes e as versões dos pacotes de mapas instalados e quaisquer mensagens de erro de Lua."
 L["ATLAS_MAP_PACK_GUIDE_URL_LABEL"] = "Downloads de pacotes de mapas e guia de instalação:"
-
 L["ATLAS_MAP_PACK_GUIDE_COPY_HINT"] = "Clique no endereço para selecioná-lo, depois copie e cole no seu navegador."
-
 L["ATLAS_BUTTON_CLOSE"] = "Fechar"
-L["ATLAS_LDB_HINT"] = [=[Clique com o botão esquerdo para abrir o Atlas.
-Clique com o botão direito para abrir as opções do Atlas.]=]
-L["ATLAS_MINIMAPLDB_HINT"] = [=[Clique com o botão esquerdo para abrir o Atlas.
-Clique com o botão direito para as opções do Atlas.
-Clique com o botão esquerdo e arraste para mover este botão.]=]
+L["ATLAS_LDB_HINT"] = "Clique com o botão esquerdo para abrir o Atlas.\nClique com o botão direito para abrir as opções do Atlas."
+L["ATLAS_MINIMAPLDB_HINT"] = "Clique com o botão esquerdo para abrir o Atlas.\nClique com o botão direito para as opções do Atlas.\nClique com o botão esquerdo e arraste para mover este botão."
 
 L["ATLAS_OPTIONS_CATDD"] = "Organize os Mapas de Instâncias por:"
 L["ATLAS_DDL_CONTINENT"] = "Continente"	-- Sort Instance Maps by: Continent
+
+-- Continent
 L["ATLAS_DDL_CONTINENT_EASTERN"] = "Masmorras dos Reinos do Leste"
 L["ATLAS_DDL_CONTINENT_KALIMDOR"] = "Masmorras de Kalimdor"
 L["ATLAS_DDL_CONTINENT_OUTLAND"] = "Masmorras de Terralém"
@@ -168,6 +132,10 @@ L["ATLAS_DDL_CONTINENT_BROKENISLES2"] = "Raides das Ilhas Partidas"
 L["ATLAS_DDL_CONTINENT_KULTIRAS"] = "Instâncias de Kul Tiras"
 L["ATLAS_DDL_CONTINENT_ZANDALAR"] = "Instâncias de Zandalar"
 L["ATLAS_DDL_CONTINENT_NAZJATAR"] = "Instâncias de Nazjatar"
+--L["ATLAS_DDL_CONTINENT_DRAGONISLES"] = "Dragon Isles Instances"
+--L["ATLAS_DDL_CONTINENT_KHAZALGAR"] = "Khaz Algar Instances"
+
+-- Level
 L["ATLAS_DDL_LEVEL"] = "Nível"		-- Sort Instance Maps by: Level
 -- BCC / prior to new level range
 L["ATLAS_DDL_LEVEL_10TO20"] = "Instâncias de Nível 10-20"
@@ -196,10 +164,13 @@ L["ATLAS_DDL_LEVEL_45TO50"] = "Instâncias de Nível 45-50"
 L["ATLAS_DDL_LEVEL_45TO60"] = "Instâncias de Nível 45-60"
 L["ATLAS_DDL_LEVEL_50TO60"] = "Instâncias de Nível 50-60"
 L["ATLAS_DDL_LEVEL_60PLUS"] = "Instâncias de Nível 60+"
+
 L["ATLAS_DDL_PARTYSIZE"] = "Tamanho do Grupo"	-- Sort Instance Maps by: Party Size
 L["ATLAS_DDL_PARTYSIZE_5"] = "Instâncias para 5 jogadores"
 L["ATLAS_DDL_PARTYSIZE_10"] = "Instâncias para 10 jogadores"
 L["ATLAS_DDL_PARTYSIZE_20TO40"] = "Instâncias para 20-40 jogadores"
+
+-- Expansion
 L["ATLAS_DDL_EXPANSION"] = "Expansão"	-- Sort Instance Maps by: Expansion
 L["ATLAS_DDL_EXPANSION_OLD"] = "Instâncias do Velho Mundo"
 L["ATLAS_DDL_EXPANSION_BC"] = "Masmorras de Burning Crusade"
@@ -212,6 +183,10 @@ L["ATLAS_DDL_EXPANSION_LEGION1"] = "Masmorras de Legion"
 L["ATLAS_DDL_EXPANSION_LEGION2"] = "Raides de Legion"
 L["ATLAS_DDL_EXPANSION_BFA"] = "Instâncias de Battle for Azeroth"
 L["ATLAS_DDL_EXPANSION_SHADOWLANDS"] = "Instâncias de Shadowlands"
+--L["ATLAS_DDL_EXPANSION_DRAGONFLIGHT"] = "Dragonflight Instances"
+--L["ATLAS_DDL_EXPANSION_THEWARWITHIN"] = "The War Within Instances"
+--L["ATLAS_DDL_EXPANSION_MIDNIGHT"] = "Midnight Instances"
+
 L["ATLAS_DDL_TYPE"] = "Tipo"			-- -- Sort Instance Maps by: Map Type
 L["ATLAS_DDL_TYPE_INSTANCE"] = "Instâncias"
 L["ATLAS_DDL_TYPE_ENTRANCE"] = "Entradas"
@@ -228,8 +203,7 @@ L["ATLAS_DEP_OK"] = "Ok!"
 
 L["ATLAS_INFO"] = "Informações do Atlas"
 
-L["ATLAS_INFO_12200"] = [=[Devido à preocupação com o aumento do tamanho dos arquivos do addon, movemos parte de nossos mapas de masmorras e plugins incorporados para pacotes de addon separados. Usuários que baixam nossos addons de alguns dos sites de jogos mais conhecidos podem receber apenas nosso addon principal, que inclui apenas a função principal do Atlas e os mapas da última expansão do WoW. Se você também quiser ver todos os mapas das expansões antigas e todos os plugins do Atlas feitos por nós, será necessário baixá-los e instalá-los separadamente. Leia o tópico do fórum abaixo para mais informações: |cff6666ffhttp://www.atlasmod.com/phpBB3/viewtopic.php?t=1522|cffffffff
- Ou visite nosso site para ver onde fazer o download: |cff6666ffhttp://www.atlasmod.com/|cffffffff]=]
+L["ATLAS_INFO_12200"] = "Devido à preocupação com o aumento do tamanho dos arquivos do addon, movemos parte de nossos mapas de masmorras e plugins incorporados para pacotes de addon separados. Usuários que baixam nossos addons de alguns dos sites de jogos mais conhecidos podem receber apenas nosso addon principal, que inclui apenas a função principal do Atlas e os mapas da última expansão do WoW. Se você também quiser ver todos os mapas das expansões antigas e todos os plugins do Atlas feitos por nós, será necessário baixá-los e instalá-los separadamente. Leia o tópico do fórum abaixo para mais informações: |cff6666ffhttp://www.atlasmod.com/phpBB3/viewtopic.php?t=1522|cffffffff\n Ou visite nosso site para ver onde fazer o download: |cff6666ffhttp://www.atlasmod.com/|cffffffff"
 L["ATLAS_INFO_12201"] = "Criamos um novo plugin - |cff6666ffAtlas Scenarios|cffffffff, para fornecer os mapas dos Novos Cenários introduzidos no WoW 5.0. Confira nosso site para mais detalhes e não se esqueça de baixá-lo/instalá-lo separadamente. |cff6666ffhttp://www.atlasmod.com/|cffffffff"
 
 L["ATLAS_MISSING_MODULE"] = "O Atlas detectou alguns módulo(s)/plugin(s) ausente(s). Pode ser que você tivesse módulo(s)/plugin(s) desatualizado(s) que foram desativados pelo Atlas. Se você já instalou todas as versões mais recentes, vá à lista de addons para verificar se todos estão ativados. Se tiver certeza de que não precisa desses módulo(s)/plugin(s) \"ausente(s)\" e não quiser ver esta mensagem novamente, você pode ir ao painel de opções para desativar a notificação. Lista de módulo(s)/plugin(s) ausente(s):"
@@ -250,6 +224,9 @@ L["ATLAS_REOPEN_LOOT_AGAIN"] = "Por favor, reabra a janela de saque para recarre
 L["Scale and Transparency"] = "Escala e Transparência"
 
 L["Click to open the corresponding World Map"] = "Clique para abrir o mapa-múndi correspondente"
+--L["Cannot open the AddOns window during combat."] = "Cannot open the AddOns window during combat."
+--L["AddonList frame is not available."] = "AddonList frame is not available."
+
 L["About"] = "Sobre"
 L["Options"] = "Opções"
 L["Addon Info"] = "Informações do addon"
@@ -293,8 +270,7 @@ L["Period"] = ". "
 L["Hyphen"] = " - "
 L["Slash"] = " / "
 L["L-SBracket"] = "["
-L["R-SBracket"] = [=[]
-]=]
+L["R-SBracket"] = "]\n"
 L["L-DQuote"] = "“"
 L["R-DQuote"] = "“"
 L["Adult"] = "Adulto"
@@ -403,3 +379,4 @@ L["Andormu <Keepers of Time>"] = "Andormu <Defensores do Tempo>"
 L["Nozari <Keepers of Time>"] = "Nozari <Defensores do Tempo>"
 L["Anachronos <Keepers of Time>"] = "Anacronos"
 end
+

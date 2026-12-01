@@ -74,9 +74,6 @@ L["ATLAS_STRING_MINLEVEL"] = "Minimale Stufe"
 L["ATLAS_STRING_MINGEARLEVEL"] = "Minimale Ausrüstungsstufe"
 
 L["ATLAS_OPTIONS_BUTTON"] = "Optionen"
-L["ATLAS_OPTIONS_FRAME"] = "Atlas-Fenster"
-L["ATLAS_OPTIONS_FRAME_SMALL"] = "Kleines Atlas-Fenster"
-L["ATLAS_OPTIONS_FRAME_LARGE"] = "Großes Atlas-Fenster"
 L["ATLAS_OPTIONS_SHOWBUT"] = "Minimap-Schalter anzeigen"
 L["ATLAS_OPTIONS_SHOWBUT_TIP"] = "Atlas Minimap-Schalter an der Minimap anzeigen."
 L["ATLAS_OPTIONS_SHOWWMBUT"] = "Button auf dem Weltkartenfenster zeigen."
@@ -91,6 +88,9 @@ L["ATLAS_OPTIONS_RCLICK_TIP"] = "Aktiviert das Rechtsklicken im Atlasfenster, um
 L["ATLAS_OPTIONS_RESETPOS"] = "Position zurücksetzen"
 L["ATLAS_OPTIONS_ACRONYMS"] = "Abkürzungen anzeigen"
 L["ATLAS_OPTIONS_ACRONYMS_TIP"] = "Zeigt die Instanz-Abkürzungen in den Kartendetails an."
+L["ATLAS_OPTIONS_FRAME"] = "Atlas-Fenster"
+L["ATLAS_OPTIONS_FRAME_SMALL"] = "Kleines Atlas-Fenster"
+L["ATLAS_OPTIONS_FRAME_LARGE"] = "Großes Atlas-Fenster"
 L["ATLAS_OPTIONS_SCALE"] = "Skalierung des Atlas Fensters"
 L["ATLAS_OPTIONS_BOSS_DESC"] = "Bossbeschreibungen anzeigen, wenn verfügbar"
 L["ATLAS_OPTIONS_BOSS_POTRAIT"] = "Bossportrait, falls verfügbar, anzeigen"
@@ -110,58 +110,20 @@ L["ATLAS_OPTIONS_HEADER_DISPLAY"] = "Anzeigeoptionen"
 L["ATLAS_OPTIONS_HEADER_ADDONCONFIG"] = "Addonkonfigurationen"
 L["ATLAS_OPTIONS_MAXMENUITEMS"] = "Maximale Zahl Menüeinträge"
 L["ATLAS_OPTIONS_MAXMENUITEMS_TIP"] = "Legt die maximale Zahl an Einträgen im Dropdown-Menü fest, bevor die Einträge in eine andere Menükategorie aufgeteilt werden."
-L["ATLAS_NO_MODULE_OR_PLUGIN"] = [=[|cffff66ffError:|r
-Atlas kann kein Kartenmodul oder Plugin 
-ermitteln was installiert und aktiviert ist. 
-Beachte, dass Atlas selbst ein Kartenbrowser ist. 
-Du musst mindestens ein Kartenmodul oder ein 
-Plugin installieren, um die Karten durchsuchen zu können.]=]
-
-L["ATLAS_NO_MODULE_OR_PLUGIN_NEW"] = [=[|cffffd200Atlas benötigt ein Kartenpaket|r
-
-Atlas ist ein Kartenbrowser und enthält selbst keine Karten. Es wurden keine aktivierten Kartenpakete oder Plugins erkannt.
-
-Für Karten von Kalimdor und den Östlichen Königreichen installiere dieses separate Addon:
-|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r
-
-Die Namen der Kartenpakete beschreiben die enthaltenen Karten, nicht den unterstützten WoW-Client. Wähle beim Herunterladen die passende Datei für deine WoW-Version.
-
-Wenn du bereits ein Kartenpaket installiert hast, stelle sicher, dass sowohl Atlas als auch das Kartenpaket in der Addon-Liste deines Charakters aktiviert sind.]=]
-
-L["ATLAS_MAP_PACK_GUIDE_TEXT"] = [=[|cffffd2001. Wähle ein Kartenpaket|r
-
-Atlas ist ein Kartenbrowser und enthält selbst keine Karten. Installiere mindestens ein Kartenpaket oder ein kompatibles Plugin, um Karten anzuzeigen.
-
-Öffne die Seite „Atlas Map Packs and Plugins“ über die unten angegebene Adresse. Dort findest du Downloadlinks zu den verfügbaren Paketen, Installationsanweisungen und Tipps zur Fehlerbehebung.
-
-Für Karten von Kalimdor und den Östlichen Königreichen wähle:
-|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r
-Dieses Kartenpaket hieß früher Atlas Classic WoW.
-
-|cffffd2002. Wähle den Download für deine WoW-Version|r
-
-Die Namen der Kartenpakete beschreiben die enthaltenen Karten, nicht den unterstützten WoW-Client. Prüfe die verfügbaren Dateien des jeweiligen Projekts und wähle einen Download, der mit deinem Client und deiner Spielversion kompatibel ist.
-
-Du musst nur die Pakete installieren, deren Karten du verwenden möchtest.
-
-|cffffd2003. Aktiviere Atlas und das Kartenpaket|r
-
-Falls WoW während der Installation läuft, starte das Spiel anschließend neu. Stelle in der Addon-Liste deines Charakters sicher, dass sowohl Atlas als auch das Kartenpaket aktiviert sind.
-
-|cffffd200Noch immer keine Karten?|r
-
-Lies den Abschnitt zur Fehlerbehebung auf der Seite „Atlas Map Packs and Plugins“. Gib bei einer Problemmeldung deine WoW-Version, die Atlas-Version, die Namen und Versionen der installierten Kartenpakete sowie etwaige Lua-Fehlermeldungen an.]=]
-
+L["ATLAS_NO_MODULE_OR_PLUGIN"] = "|cffff66ffError:|r\nAtlas kann kein Kartenmodul oder Plugin \nermitteln was installiert und aktiviert ist. \nBeachte, dass Atlas selbst ein Kartenbrowser ist. \nDu musst mindestens ein Kartenmodul oder ein \nPlugin installieren, um die Karten durchsuchen zu können."
+L["ATLAS_NO_MODULE_OR_PLUGIN_NEW"] = "|cffffd200Atlas benötigt ein Kartenpaket|r\n\nAtlas ist ein Kartenbrowser und enthält selbst keine Karten. Es wurden keine aktivierten Kartenpakete oder Plugins erkannt.\n\nFür Karten von Kalimdor und den Östlichen Königreichen installiere dieses separate Addon:\n|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r\n\nDie Namen der Kartenpakete beschreiben die enthaltenen Karten, nicht den unterstützten WoW-Client. Wähle beim Herunterladen die passende Datei für deine WoW-Version.\n\nWenn du bereits ein Kartenpaket installiert hast, stelle sicher, dass sowohl Atlas als auch das Kartenpaket in der Addon-Liste deines Charakters aktiviert sind."
+--L["ATLAS_MAP_PACK_GUIDE"] = "Map Pack Guide"
+L["ATLAS_MAP_PACK_GUIDE_TEXT"] = "|cffffd2001. Wähle ein Kartenpaket|r\n\nAtlas ist ein Kartenbrowser und enthält selbst keine Karten. Installiere mindestens ein Kartenpaket oder ein kompatibles Plugin, um Karten anzuzeigen.\n\nÖffne die Seite „Atlas Map Packs and Plugins“ über die unten angegebene Adresse. Dort findest du Downloadlinks zu den verfügbaren Paketen, Installationsanweisungen und Tipps zur Fehlerbehebung.\n\nFür Karten von Kalimdor und den Östlichen Königreichen wähle:\n|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r\nDieses Kartenpaket hieß früher Atlas Classic WoW.\n\n|cffffd2002. Wähle den Download für deine WoW-Version|r\n\nDie Namen der Kartenpakete beschreiben die enthaltenen Karten, nicht den unterstützten WoW-Client. Prüfe die verfügbaren Dateien des jeweiligen Projekts und wähle einen Download, der mit deinem Client und deiner Spielversion kompatibel ist.\n\nDu musst nur die Pakete installieren, deren Karten du verwenden möchtest.\n\n|cffffd2003. Aktiviere Atlas und das Kartenpaket|r\n\nFalls WoW während der Installation läuft, starte das Spiel anschließend neu. Stelle in der Addon-Liste deines Charakters sicher, dass sowohl Atlas als auch das Kartenpaket aktiviert sind.\n\n|cffffd200Noch immer keine Karten?|r\n\nLies den Abschnitt zur Fehlerbehebung auf der Seite „Atlas Map Packs and Plugins“. Gib bei einer Problemmeldung deine WoW-Version, die Atlas-Version, die Namen und Versionen der installierten Kartenpakete sowie etwaige Lua-Fehlermeldungen an."
 L["ATLAS_MAP_PACK_GUIDE_URL_LABEL"] = "Downloads und Installationsanleitung für Kartenpakete:"
-
 L["ATLAS_MAP_PACK_GUIDE_COPY_HINT"] = "Klicke auf die Adresse, um sie zu markieren. Kopiere sie anschließend und füge sie in deinen Browser ein."
-
 L["ATLAS_BUTTON_CLOSE"] = "Schließen"
 L["ATLAS_LDB_HINT"] = "Linke Maustaste drücken, um Atlas zu öffnen.\nRechte Maustaste drücken, um die Atlas Optionen anzuzeigen."
 L["ATLAS_MINIMAPLDB_HINT"] = "Linke Maustaste drücken, um Atlas zu öffnen.\nRechte Maustaste drücken, um die Atlas Optionen anzuzeigen.\nLinke Maustaste gedrückt halten, um diesen Schalter zu verschieben."
 
 L["ATLAS_OPTIONS_CATDD"] = "Sortierung der Karten nach:"
-L["ATLAS_DDL_CONTINENT"] = "Kontinent"
+L["ATLAS_DDL_CONTINENT"] = "Kontinent"	-- Sort Instance Maps by: Continent
+
+-- Continent
 L["ATLAS_DDL_CONTINENT_EASTERN"] = "Instanzen der Östlichen Königreiche"
 L["ATLAS_DDL_CONTINENT_KALIMDOR"] = "Instanzen von Kalimdor"
 L["ATLAS_DDL_CONTINENT_OUTLAND"] = "Instanzen der Scherbenwelt"
@@ -175,6 +137,10 @@ L["ATLAS_DDL_CONTINENT_BROKENISLES2"] = "Schlachtzüge der Verheerten Inseln"
 L["ATLAS_DDL_CONTINENT_KULTIRAS"] = "Instanzen in Kul Tiras"
 L["ATLAS_DDL_CONTINENT_ZANDALAR"] = "Instanzen in Zandalar"
 L["ATLAS_DDL_CONTINENT_NAZJATAR"] = "Instanzen in Nazjatar"
+--L["ATLAS_DDL_CONTINENT_DRAGONISLES"] = "Dragon Isles Instances"
+--L["ATLAS_DDL_CONTINENT_KHAZALGAR"] = "Khaz Algar Instances"
+
+-- Level
 L["ATLAS_DDL_LEVEL"] = "Stufe"
 -- BCC / prior to new level range
 L["ATLAS_DDL_LEVEL_10TO20"] = "Instanzen Stufe 10-20"
@@ -203,11 +169,14 @@ L["ATLAS_DDL_LEVEL_45TO50"] = "Instanzen Stufe 45-50"
 L["ATLAS_DDL_LEVEL_45TO60"] = "Instanzen Stufe 45-60"
 L["ATLAS_DDL_LEVEL_50TO60"] = "Instanzen Stufe 50-60"
 L["ATLAS_DDL_LEVEL_60PLUS"] = "Instanzen Stufe 60+"
-L["ATLAS_DDL_PARTYSIZE"] = "Gruppengröße"
+
+L["ATLAS_DDL_PARTYSIZE"] = "Gruppengröße"	-- Sort Instance Maps by: Party Size
 L["ATLAS_DDL_PARTYSIZE_5"] = "Instanzen für 5 Spieler"
 L["ATLAS_DDL_PARTYSIZE_10"] = "Instanzen für 10 Spieler"
 L["ATLAS_DDL_PARTYSIZE_20TO40"] = "Instanzen für 20-40 Spieler"
-L["ATLAS_DDL_EXPANSION"] = "Erweiterung"
+
+-- Expansion
+L["ATLAS_DDL_EXPANSION"] = "Erweiterung"	-- Sort Instance Maps by: Expansion
 L["ATLAS_DDL_EXPANSION_OLD"] = "Instanzen der alten Welt"
 L["ATLAS_DDL_EXPANSION_BC"] = "Burning Crusade Instanzen"
 L["ATLAS_DDL_EXPANSION_WOTLK"] = "Wrath of the Lich King Instanzen"
@@ -219,7 +188,11 @@ L["ATLAS_DDL_EXPANSION_LEGION1"] = "Dungeons aus Legion"
 L["ATLAS_DDL_EXPANSION_LEGION2"] = "Schlachtzüge aus Legion"
 L["ATLAS_DDL_EXPANSION_BFA"] = "Instanzen aus Battle for Azeroth"
 L["ATLAS_DDL_EXPANSION_SHADOWLANDS"] = "Instanzen aus Shadowlands"
-L["ATLAS_DDL_TYPE"] = "Typ"
+--L["ATLAS_DDL_EXPANSION_DRAGONFLIGHT"] = "Dragonflight Instances"
+--L["ATLAS_DDL_EXPANSION_THEWARWITHIN"] = "The War Within Instances"
+--L["ATLAS_DDL_EXPANSION_MIDNIGHT"] = "Midnight Instances"
+
+L["ATLAS_DDL_TYPE"] = "Typ" -- Sort Instance Maps by: Map Type
 L["ATLAS_DDL_TYPE_INSTANCE"] = "Instanzen"
 L["ATLAS_DDL_TYPE_ENTRANCE"] = "Eingänge"
 
@@ -229,26 +202,16 @@ L["ATLAS_SEARCH_UNAVAIL"] = "Suche nicht verfügbar"
 
 L["ATLAS_DEP_MSG1"] = "Atlas hat veraltete Module entdeckt."
 L["ATLAS_DEP_MSG2"] = "Daher wurden diese Module deaktiviert."
-L["ATLAS_DEP_MSG3"] = [=[Entfernen Sie diese(s) aus Ihrem Verzeichnis AddOns und installiere die neuste Version.
-
-Liste veralteter Plugins/Module/Addons:]=]
-L["ATLAS_DEP_MSG4"] = [=[Sobald Sie die neuesten installiert haben,
-vergessen Sie nicht, sie in der Addon-Liste zu aktivieren.]=]
+L["ATLAS_DEP_MSG3"] = "Entfernen Sie diese(s) aus Ihrem Verzeichnis AddOns und installiere die neuste Version.\n\nListe veralteter Plugins/Module/Addons:"
+L["ATLAS_DEP_MSG4"] = "Sobald Sie die neuesten installiert haben,\nvergessen Sie nicht, sie in der Addon-Liste zu aktivieren."
 L["ATLAS_DEP_OK"] = "OK"
 
 L["ATLAS_INFO"] = "Atlas Information"
+
 L["ATLAS_INFO_12200"] = "Wichtiger Hinweis:\n\nDa die Addondatei stets größer wird, wurde ein Teil \nder Instanzkarten in getrennte Module verschoben.\n\nBeim Download des Addons von den bekannten Webseiten \nerhält man daher nun lediglich das Haupt-Addon mit den Kernfunktionen \nund den Instanzkarten von Cataclysm.\n\nWer alle alten Instanzkarten und alle Atlas Plugins benötigt, \nmuss diese seperat herunterladen.\n\nMehr Infos dazu gibt es im Forum:\nhttp://www.atlasmod.com/phpBB3/viewtopic.php?t=1522"
 
-L["ATLAS_MISSING_MODULE"] = [=[Atlas hat fehlende Module/Plugins erkannt.
-
-Es könnte sein, dass du veraltete Module/Plugins verwendest, die von Atlas deaktiviert wurden.
-Wenn du jetzt alle aktualisiert hast, öffne deine Addonliste, um nachzusehen, ob alle aktiviert wurden.
-
-Wenn du dir sicher bist, dass du diese "fehlenden" Module/Plugins nicht benötigst und du daher diese Meldung nicht sehen willst, kannst du die Meldung im Optionsmenü deaktivieren.
-
-Liste fehlender Module/Plugins:]=]
+L["ATLAS_MISSING_MODULE"] = "Atlas hat fehlende Module/Plugins erkannt.\n\nEs könnte sein, dass du veraltete Module/Plugins verwendest, die von Atlas deaktiviert wurden.\nWenn du jetzt alle aktualisiert hast, öffne deine Addonliste, um nachzusehen, ob alle aktiviert wurden.\n\nWenn du dir sicher bist, dass du diese \"fehlenden\" Module/Plugins nicht benötigst und du daher diese Meldung nicht sehen willst, kannst du die Meldung im Optionsmenü deaktivieren.\n\nListe fehlender Module/Plugins:"
 L["ATLAS_OPEN_ADDON_LIST"] = "Addon-Liste öffnen"
-
 
 L["ATLAS_OPEN_ACHIEVEMENT"] = "Klicken, um das Erfolgsfenster zu öffnen."
 L["ATLAS_OPEN_ADVENTURE"] = "Klicken, um den Abenteuerführer zu öffnen."
@@ -265,6 +228,9 @@ L["ATLAS_REOPEN_LOOT_AGAIN"] = "Bitte öffne das Beutefenster zum Neuladen erneu
 --L["Scale and Transparency"] = "Scale and Transparency"
 
 L["Click to open the corresponding World Map"] = "Klicken, um die entsprechende Weltkarte zu öffnen"
+--L["Cannot open the AddOns window during combat."] = "Cannot open the AddOns window during combat."
+--L["AddonList frame is not available."] = "AddonList frame is not available."
+
 L["About"] = "Über"
 L["Options"] = "Optionen"
 L["Addon Info"] = "Addon-Info"
@@ -299,7 +265,7 @@ L["Heroic_Symbol"] = "(H)"
 L["Mythic_Symbol"] = "(M)"
 --Misc strings
 --Symbols
-L["Colon"] = ": "
+L["Colon"] = ": " -- The colon symbol to be used in string, ex: "Zone: Firelands
 L["Semicolon"] = "; "
 L["L-Parenthesis"] = " ("
 L["R-Parenthesis"] = ") "
@@ -312,7 +278,7 @@ L["R-SBracket"] = "]"
 L["L-DQuote"] = "\""
 L["R-DQuote"] = "\""
 L["Adult"] = "Erwachsen"
-L["AKA"] = "AKA"
+L["AKA"] = "AKA" -- As Known As
 L["Arcane Container"] = "Arkaner Behälter"
 L["Arms Warrior"] = "Offensiv Krieger"
 L["Attunement Required"] = "Zugangsquest erforderlich"
@@ -382,7 +348,7 @@ L["Transport"] = "Transport"
 L["Profile Options"] = "Profiloptionen"
 
 --Map sections
-L["MapA"] = " [A]"
+L["MapA"] = " [A]" -- For example: Shado-Pan Monastery [A]
 L["MapB"] = " [B]"
 L["MapC"] = " [C]"
 L["MapD"] = " [D]"
@@ -417,3 +383,4 @@ L["Andormu <Keepers of Time>"] = "Andormu <Hüter der Zeit>"
 L["Nozari <Keepers of Time>"] = "Nozari <Hüter der Zeit>"
 L["Anachronos <Keepers of Time>"] = "Anachronos <Hüter der Zeit>"
 end
+

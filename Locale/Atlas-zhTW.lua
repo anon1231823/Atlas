@@ -66,9 +66,6 @@ L["ATLAS_STRING_MINLEVEL"] = "最低等級"
 L["ATLAS_STRING_MINGEARLEVEL"] = "最低裝備等級"
 
 L["ATLAS_OPTIONS_BUTTON"] = "選項"
-L["ATLAS_OPTIONS_FRAME"] = "Atlas 視窗"
-L["ATLAS_OPTIONS_FRAME_SMALL"] = "小型 Atlas 視窗"
-L["ATLAS_OPTIONS_FRAME_LARGE"] = "大型 Atlas 視窗"
 L["ATLAS_OPTIONS_SHOWBUT"] = "在小地圖旁顯示 Atlas 按鈕"
 L["ATLAS_OPTIONS_SHOWBUT_TIP"] = "在小地圖旁顯示 Atlas 按鈕"
 L["ATLAS_OPTIONS_SHOWWMBUT"] = "在世界地圖上顯示 Atlas 按鈕"
@@ -83,6 +80,9 @@ L["ATLAS_OPTIONS_RCLICK_TIP"] = "啟用在 Atlas 視窗中按下滑鼠右鍵自�
 L["ATLAS_OPTIONS_RESETPOS"] = "重設位置"
 L["ATLAS_OPTIONS_ACRONYMS"] = "顯示副本縮寫"
 L["ATLAS_OPTIONS_ACRONYMS_TIP"] = "在地圖的詳盡敘述中顯示副本的縮寫"
+L["ATLAS_OPTIONS_FRAME"] = "Atlas 視窗"
+L["ATLAS_OPTIONS_FRAME_SMALL"] = "小型 Atlas 視窗"
+L["ATLAS_OPTIONS_FRAME_LARGE"] = "大型 Atlas 視窗"
 L["ATLAS_OPTIONS_SCALE"] = "Atlas 視窗大小比率"
 L["ATLAS_OPTIONS_BOSS_DESC"] = "當首領資訊可獲取時，顯示該資訊"
 L["ATLAS_OPTIONS_BOSS_POTRAIT"] = "當首領頭像可獲取時，顯示首領頭像"
@@ -102,61 +102,15 @@ L["ATLAS_OPTIONS_HEADER_DISPLAY"] = "顯示選項"
 L["ATLAS_OPTIONS_HEADER_ADDONCONFIG"] = "插件設定"
 L["ATLAS_OPTIONS_MAXMENUITEMS"] = "選單最大值"
 L["ATLAS_OPTIONS_MAXMENUITEMS_TIP"] = "設定下拉選單最大可顯示的地圖數量，超過後才分割至下一個地圖類別。"
-L["ATLAS_NO_MODULE_OR_PLUGIN"] = [=[|cffff66ff錯誤：|r
-Atlas 無法偵測到任何的地圖模組或插件
-被安裝且啟用。
-提醒您，Atlas 本身只是個地圖瀏覽器，
-您將必須至少安裝一個地圖模組或插件
-以瀏覽地圖。]=]
-
-L["ATLAS_NO_MODULE_OR_PLUGIN_NEW"] = [=[|cffffd200Atlas 需要地圖包|r
-
-Atlas 是地圖瀏覽器，本身不包含地圖。目前未偵測到任何已啟用的地圖包或插件。
-
-若要瀏覽卡林多與東部王國的地圖，請另外安裝以下插件：
-|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r
-
-地圖包名稱描述的是收錄的地圖內容，而非支援的 WoW 遊戲版本。下載時，請選擇適合你目前 WoW 版本的檔案。
-
-如果你已安裝地圖包，請確認 Atlas 和地圖包都已在目前角色的插件列表中啟用。]=]
-
+L["ATLAS_NO_MODULE_OR_PLUGIN"] = "|cffff66ff錯誤：|r\nAtlas 無法偵測到任何的地圖模組或插件\n被安裝且啟用。\n提醒您，Atlas 本身只是個地圖瀏覽器，\n您將必須至少安裝一個地圖模組或插件\n以瀏覽地圖。"
+L["ATLAS_NO_MODULE_OR_PLUGIN_NEW"] = "|cffffd200Atlas 需要地圖包|r\n\nAtlas 是地圖瀏覽器，本身不包含地圖。目前未偵測到任何已啟用的地圖包或插件。\n\n若要瀏覽卡林多與東部王國的地圖，請另外安裝以下插件：\n|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r\n\n地圖包名稱描述的是收錄的地圖內容，而非支援的 WoW 遊戲版本。下載時，請選擇適合你目前 WoW 版本的檔案。\n\n如果你已安裝地圖包，請確認 Atlas 和地圖包都已在目前角色的插件列表中啟用。"
 L["ATLAS_MAP_PACK_GUIDE"] = "地圖包安裝指引"
-
-L["ATLAS_MAP_PACK_GUIDE_TEXT"] = [=[|cffffd2001. 選擇地圖包|r
-
-Atlas 是地圖瀏覽器，本身不包含地圖。請另外安裝至少一個地圖包或相容插件，才能瀏覽地圖。
-
-請使用下方網址前往 Atlas 地圖包與插件指引頁面，查看可用套件的下載連結、安裝步驟與疑難排解說明。
-
-若要瀏覽卡林多與東部王國的地圖，請選擇：
-|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r
-此地圖包原名為 Atlas Classic WoW。
-
-|cffffd2002. 選擇適合你目前 WoW 版本的下載檔案|r
-
-地圖包名稱描述的是收錄的地圖內容，而非支援的 WoW 遊戲版本。請查看各專案提供的檔案，選擇適合你目前遊戲客戶端與版本的下載檔案。
-
-你只需要安裝包含所需地圖的套件，不必全部安裝。
-
-|cffffd2003. 啟用 Atlas 與地圖包|r
-
-安裝完成後，如果 WoW 正在執行，請重新啟動遊戲。在目前角色的插件列表中，確認 Atlas 和地圖包都已啟用。
-
-|cffffd200仍然看不到地圖？|r
-
-請查看 Atlas 地圖包與插件指引頁面的疑難排解章節。回報問題時，請提供 WoW 版本、Atlas 版本、已安裝地圖包的名稱與版本，以及任何 Lua 錯誤訊息。]=]
-
+L["ATLAS_MAP_PACK_GUIDE_TEXT"] = "|cffffd2001. 選擇地圖包|r\n\nAtlas 是地圖瀏覽器，本身不包含地圖。請另外安裝至少一個地圖包或相容插件，才能瀏覽地圖。\n\n請使用下方網址前往 Atlas 地圖包與插件指引頁面，查看可用套件的下載連結、安裝步驟與疑難排解說明。\n\n若要瀏覽卡林多與東部王國的地圖，請選擇：\n|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r\n此地圖包原名為 Atlas Classic WoW。\n\n|cffffd2002. 選擇適合你目前 WoW 版本的下載檔案|r\n\n地圖包名稱描述的是收錄的地圖內容，而非支援的 WoW 遊戲版本。請查看各專案提供的檔案，選擇適合你目前遊戲客戶端與版本的下載檔案。\n\n你只需要安裝包含所需地圖的套件，不必全部安裝。\n\n|cffffd2003. 啟用 Atlas 與地圖包|r\n\n安裝完成後，如果 WoW 正在執行，請重新啟動遊戲。在目前角色的插件列表中，確認 Atlas 和地圖包都已啟用。\n\n|cffffd200仍然看不到地圖？|r\n\n請查看 Atlas 地圖包與插件指引頁面的疑難排解章節。回報問題時，請提供 WoW 版本、Atlas 版本、已安裝地圖包的名稱與版本，以及任何 Lua 錯誤訊息。"
 L["ATLAS_MAP_PACK_GUIDE_URL_LABEL"] = "地圖包下載連結與安裝指引："
-
 L["ATLAS_MAP_PACK_GUIDE_COPY_HINT"] = "點選網址即可選取，再複製並貼到瀏覽器。"
-
 L["ATLAS_BUTTON_CLOSE"] = "關閉"
-L["ATLAS_LDB_HINT"] = [=[左鍵開啟 Atlas。
-中鍵開啟 Atlas 選項。
-右鍵打開顯示選單。"]=]
-L["ATLAS_MINIMAPLDB_HINT"] = [=[左鍵開啟 Atlas。
-右鍵開啟 Atlas 選項。
-左鍵並拖曳以移動圖示按鈕位置。]=]
+L["ATLAS_LDB_HINT"] = "左鍵開啟 Atlas。\n中鍵開啟 Atlas 選項。\n右鍵打開顯示選單。\""
+L["ATLAS_MINIMAPLDB_HINT"] = "左鍵開啟 Atlas。\n右鍵開啟 Atlas 選項。\n左鍵並拖曳以移動圖示按鈕位置。"
 
 L["ATLAS_OPTIONS_CATDD"] = "副本地圖分類方式:"
 L["ATLAS_DDL_CONTINENT"] = "依不同大陸分類"	-- Sort Instance Maps by: Continent
@@ -207,6 +161,7 @@ L["ATLAS_DDL_LEVEL_45TO50"] = "副本等級介於 45-50"
 L["ATLAS_DDL_LEVEL_45TO60"] = "副本等級介於 45-60"
 L["ATLAS_DDL_LEVEL_50TO60"] = "副本等級介於 50-60"
 L["ATLAS_DDL_LEVEL_60PLUS"] = "副本等級大於 60"
+
 L["ATLAS_DDL_PARTYSIZE"] = "依隊伍人數分類"	-- Sort Instance Maps by: Party Size
 L["ATLAS_DDL_PARTYSIZE_5"] = "5 人地城"
 L["ATLAS_DDL_PARTYSIZE_10"] = "10 人團隊副本"
@@ -239,46 +194,16 @@ L["ATLAS_SEARCH_UNAVAIL"] = "搜尋功能停用"
 
 L["ATLAS_DEP_MSG1"] = "Atlas 偵測到過期的模組/相依插件。"
 L["ATLAS_DEP_MSG2"] = "這個/這些模組已從這個角色被停用。"
-L["ATLAS_DEP_MSG3"] = [=[請將這個/這些模組從 AddOns 目錄移除，
-然後再去取得最新的版本並加以安裝。
-
-以下是過期的模組/相依插件列表：]=]
-L["ATLAS_DEP_MSG4"] = [=[當您將過期的模組/相依插件替換並安裝成新版之後，
-請別忘記在插件列表裡啟用它(們)。]=]
+L["ATLAS_DEP_MSG3"] = "請將這個/這些模組從 AddOns 目錄移除，\n然後再去取得最新的版本並加以安裝。\n\n以下是過期的模組/相依插件列表："
+L["ATLAS_DEP_MSG4"] = "當您將過期的模組/相依插件替換並安裝成新版之後，\n請別忘記在插件列表裡啟用它(們)。"
 L["ATLAS_DEP_OK"] = "OK"
 
 L["ATLAS_INFO"] = "Atlas 訊息"
 
-L["ATLAS_INFO_12200"] = [=[重要提示：
+L["ATLAS_INFO_12200"] = "重要提示：\n\n由於副本插件檔案大小日益增加，我們已獨立出部分副本地圖和內建插件\n到單獨的模組。\n\n您從各大遊戲插件網站所下載的 Atlas 插件，可能只包含了主要的核心功能\n與最新資料片裡的副本地圖。\n\n若您想要取得包含舊的資料片的所有地圖，以及 Atlas 團隊所開發的其他\n模組，您必須分別下載這些獨立模組的壓縮檔並分別進行安裝。\n\n請詳讀我們論壇的這個討論串以了解更多詳情：\n|cff6666ffhttp://www.atlasmod.com/phpBB3/viewtopic.php?t=1522|cffffffff\n或造訪我們的首頁：\n|cff6666ffhttp://www.atlasmod.com/|cffffffff"
+L["ATLAS_INFO_12201"] = "我們最近新增了一個新的 Atlas 插件 - |cff6666ffAtlas 情境地圖|cffffffff，用以提供 WoW 5.0 \n起新增的情境事件的地圖。\n\n請參見我們的網站以取得更詳細的資訊，並請記得分別下載並安裝此插件。\n|cff6666ffhttp://www.atlasmod.com/|cffffffff"
 
-由於副本插件檔案大小日益增加，我們已獨立出部分副本地圖和內建插件
-到單獨的模組。
-
-您從各大遊戲插件網站所下載的 Atlas 插件，可能只包含了主要的核心功能
-與最新資料片裡的副本地圖。
-
-若您想要取得包含舊的資料片的所有地圖，以及 Atlas 團隊所開發的其他
-模組，您必須分別下載這些獨立模組的壓縮檔並分別進行安裝。
-
-請詳讀我們論壇的這個討論串以了解更多詳情：
-|cff6666ffhttp://www.atlasmod.com/phpBB3/viewtopic.php?t=1522|cffffffff
-或造訪我們的首頁：
-|cff6666ffhttp://www.atlasmod.com/|cffffffff]=]
-L["ATLAS_INFO_12201"] = [=[我們最近新增了一個新的 Atlas 插件 - |cff6666ffAtlas 情境地圖|cffffffff，用以提供 WoW 5.0 
-起新增的情境事件的地圖。
-
-請參見我們的網站以取得更詳細的資訊，並請記得分別下載並安裝此插件。
-|cff6666ffhttp://www.atlasmod.com/|cffffffff]=]
-
-L["ATLAS_MISSING_MODULE"] = [=[Atlas 已偵測到遺失的模組／插件。
-
-這有可能是因為先前您有過期的模組／插件而被 Atlas 停用。
-如果您現在已經將所有的模組／插件安裝到最新版，請到插件列表裡確認是否所有的項目都已被啟用。
-
-如果您確認您不需要這些「遺失」的插件並且不想繼續看到這樣的通知，您可以到選項視窗去關閉通知。
-
-以下是遺失的模組／插件列表：
-]=]
+L["ATLAS_MISSING_MODULE"] = "Atlas 已偵測到遺失的模組／插件。\n\n這有可能是因為先前您有過期的模組／插件而被 Atlas 停用。\n如果您現在已經將所有的模組／插件安裝到最新版，請到插件列表裡確認是否所有的項目都已被啟用。\n\n如果您確認您不需要這些「遺失」的插件並且不想繼續看到這樣的通知，您可以到選項視窗去關閉通知。\n\n以下是遺失的模組／插件列表：\n"
 L["ATLAS_OPEN_ADDON_LIST"] = "開啟插件列表"
 
 L["ATLAS_OPEN_ACHIEVEMENT"] = "按下以開啟成就細節。"
@@ -410,9 +335,7 @@ L["Wave 6"] = "第 6 波"
 L["Wave 10"] = "第 10 波"
 L["Wave 12"] = "第 12 波"
 L["Wave 18"] = "第 18 波"	
-L["MapsNotFound"] = [=[目前的副本找不到對應的地圖影像檔。
-
-請確認您是否有安裝 Atlas 相關的副本地圖模組。]=]
+L["MapsNotFound"] = "目前的副本找不到對應的地圖影像檔。\n\n請確認您是否有安裝 Atlas 相關的副本地圖模組。"
 L["PossibleMissingModule"] = "遺失的地圖應是來自以下的模組："
 L["Transport"] = "傳送"
 L["Profile Options"] = "設定檔選項"
@@ -453,3 +376,4 @@ L["Andormu <Keepers of Time>"] = "安杜姆 <時光守望者>"
 L["Nozari <Keepers of Time>"] = "諾札瑞 <時光守望者>"
 L["Anachronos <Keepers of Time>"] = "安納克羅斯 <時光守望者>"
 end
+

@@ -69,11 +69,9 @@ L["ATLAS_STRING_MINLEVEL"] = "需要等级"
 L["ATLAS_STRING_MINGEARLEVEL"] = "最低装备等级"
 
 L["ATLAS_OPTIONS_BUTTON"] = "选项"
-L["ATLAS_OPTIONS_FRAME"] = "Atlas 窗口"
-L["ATLAS_OPTIONS_FRAME_SMALL"] = "小型 Atlas 窗口"
-L["ATLAS_OPTIONS_FRAME_LARGE"] = "大型 Atlas 窗口"
 L["ATLAS_OPTIONS_SHOWBUT"] = "在小地图周围显示图标"
 L["ATLAS_OPTIONS_SHOWBUT_TIP"] = "在小地图旁显示 Atlas 按钮。"
+--L["ATLAS_OPTIONS_SHOWWMBUT"] = "Show Button on World Map window."
 L["ATLAS_OPTIONS_AUTOSEL"] = "自动选择副本地图"
 L["ATLAS_OPTIONS_AUTOSEL_TIP"] = "Atlas 可侦测您目前所在的副区域以判定您所在的副本，开启 Atlas 时将会自动选择到该副本地图。"
 L["ATLAS_OPTIONS_BUTPOS"] = "图标位置"
@@ -85,6 +83,9 @@ L["ATLAS_OPTIONS_RCLICK_TIP"] = "在 Atlas 窗口中右击自动切换到魔兽�
 L["ATLAS_OPTIONS_RESETPOS"] = "重置位置"
 L["ATLAS_OPTIONS_ACRONYMS"] = "显示简称"
 L["ATLAS_OPTIONS_ACRONYMS_TIP"] = "在地图的详尽叙述中显示副本的缩写。"
+L["ATLAS_OPTIONS_FRAME"] = "Atlas 窗口"
+L["ATLAS_OPTIONS_FRAME_SMALL"] = "小型 Atlas 窗口"
+L["ATLAS_OPTIONS_FRAME_LARGE"] = "大型 Atlas 窗口"
 L["ATLAS_OPTIONS_SCALE"] = "缩放"
 L["ATLAS_OPTIONS_BOSS_DESC"] = "当首领信息可获取时, 显示该信息"
 L["ATLAS_OPTIONS_BOSS_POTRAIT"] = "当可用时显示首领头像"
@@ -104,52 +105,12 @@ L["ATLAS_OPTIONS_HEADER_DISPLAY"] = "显示选项"
 L["ATLAS_OPTIONS_HEADER_ADDONCONFIG"] = "插件配置"
 L["ATLAS_OPTIONS_MAXMENUITEMS"] = "菜单物品最大值"
 L["ATLAS_OPTIONS_MAXMENUITEMS_TIP"] = "配置下拉菜单可显示的最大数量，超过限制的会分离到下一个菜单类别。"
-L["ATLAS_NO_MODULE_OR_PLUGIN"] = [=[|cffff66ff错误：|r
-Atlas 不能侦测到安装或启用任何
-地图模块或插件。
-请注意 Atlas 自身是地图浏览器，
-需要安装至少一个地图模块或插
-件才能浏览地图。]=]
-
-L["ATLAS_NO_MODULE_OR_PLUGIN_NEW"] = [=[|cffffd200Atlas 需要地图包|r
-
-Atlas 是地图浏览器，本身不包含地图。目前未检测到任何已启用的地图包或插件。
-
-如需浏览卡利姆多和东部王国的地图，请单独安装以下插件：
-|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r
-
-地图包名称描述的是收录的地图内容，而非支持的 WoW 客户端版本。下载时，请选择适合你当前 WoW 版本的文件。
-
-如果你已安装地图包，请确认 Atlas 和地图包都已在当前角色的插件列表中启用。]=]
-
-L["ATLAS_MAP_PACK_GUIDE_TEXT"] = [=[|cffffd2001. 选择地图包|r
-
-Atlas 是地图浏览器，本身不包含地图。请单独安装至少一个地图包或兼容插件，才能浏览地图。
-
-请使用下方网址访问 Atlas 地图包与插件指南页面，查看可用软件包的下载链接、安装步骤和疑难解答。
-
-如需浏览卡利姆多和东部王国的地图，请选择：
-|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r
-此地图包原名为 Atlas Classic WoW。
-
-|cffffd2002. 选择适合当前 WoW 版本的下载文件|r
-
-地图包名称描述的是收录的地图内容，而非支持的 WoW 客户端。请查看各项目提供的文件，选择与当前客户端及游戏版本兼容的下载文件。
-
-你只需安装包含所需地图的软件包，无需全部安装。
-
-|cffffd2003. 启用 Atlas 和地图包|r
-
-安装完成后，如果 WoW 正在运行，请重新启动游戏。在当前角色的插件列表中，确认 Atlas 和地图包均已启用。
-
-|cffffd200仍然看不到地图？|r
-
-请查看 Atlas 地图包与插件指南页面的疑难解答部分。报告问题时，请提供 WoW 版本、Atlas 版本、已安装地图包的名称与版本，以及任何 Lua 错误信息。]=]
-
+L["ATLAS_NO_MODULE_OR_PLUGIN"] = "|cffff66ff错误：|r\nAtlas 不能侦测到安装或启用任何\n地图模块或插件。\n请注意 Atlas 自身是地图浏览器，\n需要安装至少一个地图模块或插\n件才能浏览地图。"
+L["ATLAS_NO_MODULE_OR_PLUGIN_NEW"] = "|cffffd200Atlas 需要地图包|r\n\nAtlas 是地图浏览器，本身不包含地图。目前未检测到任何已启用的地图包或插件。\n\n如需浏览卡利姆多和东部王国的地图，请单独安装以下插件：\n|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r\n\n地图包名称描述的是收录的地图内容，而非支持的 WoW 客户端版本。下载时，请选择适合你当前 WoW 版本的文件。\n\n如果你已安装地图包，请确认 Atlas 和地图包都已在当前角色的插件列表中启用。"
+--L["ATLAS_MAP_PACK_GUIDE"] = "Map Pack Guide"
+L["ATLAS_MAP_PACK_GUIDE_TEXT"] = "|cffffd2001. 选择地图包|r\n\nAtlas 是地图浏览器，本身不包含地图。请单独安装至少一个地图包或兼容插件，才能浏览地图。\n\n请使用下方网址访问 Atlas 地图包与插件指南页面，查看可用软件包的下载链接、安装步骤和疑难解答。\n\n如需浏览卡利姆多和东部王国的地图，请选择：\n|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r\n此地图包原名为 Atlas Classic WoW。\n\n|cffffd2002. 选择适合当前 WoW 版本的下载文件|r\n\n地图包名称描述的是收录的地图内容，而非支持的 WoW 客户端。请查看各项目提供的文件，选择与当前客户端及游戏版本兼容的下载文件。\n\n你只需安装包含所需地图的软件包，无需全部安装。\n\n|cffffd2003. 启用 Atlas 和地图包|r\n\n安装完成后，如果 WoW 正在运行，请重新启动游戏。在当前角色的插件列表中，确认 Atlas 和地图包均已启用。\n\n|cffffd200仍然看不到地图？|r\n\n请查看 Atlas 地图包与插件指南页面的疑难解答部分。报告问题时，请提供 WoW 版本、Atlas 版本、已安装地图包的名称与版本，以及任何 Lua 错误信息。"
 L["ATLAS_MAP_PACK_GUIDE_URL_LABEL"] = "地图包下载链接与安装指南："
-
 L["ATLAS_MAP_PACK_GUIDE_COPY_HINT"] = "点击网址即可选中，再复制并粘贴到浏览器。"
-
 L["ATLAS_BUTTON_CLOSE"] = "关闭"
 L["ATLAS_LDB_HINT"] = "单击打开 Atlas。\n右击打开 Atlas 选项。"
 L["ATLAS_MINIMAPLDB_HINT"] = "单击打开 Atlas。\n右击打开 Atlas 选项。\n单击並拖拉可移动这个按钮。"
@@ -235,19 +196,16 @@ L["ATLAS_SEARCH_UNAVAIL"] = "搜索不可用"
 
 L["ATLAS_DEP_MSG1"] = "检测到过期的 Atlas 扩展插件。"
 L["ATLAS_DEP_MSG2"] = "这些插件已经被禁用。"
-L["ATLAS_DEP_MSG3"] = [=[请从插件目录（AddOns）中将其删除并安装最新的。
-
-过期扩展/模块/插件列表：]=]
-L["ATLAS_DEP_MSG4"] = [=[每当安一个装最新的，
-别忘了在插件列表里启用它。]=]
+L["ATLAS_DEP_MSG3"] = "请从插件目录（AddOns）中将其删除并安装最新的。\n\n过期扩展/模块/插件列表："
+L["ATLAS_DEP_MSG4"] = "每当安一个装最新的，\n别忘了在插件列表里启用它。"
 L["ATLAS_DEP_OK"] = "确定"
 
 L["ATLAS_INFO"] = "Atlas 信息"
-L["ATLAS_INFO_12200"] = "重要提示：\n\n由于增加插件文件大小的关注，我们\n移出部分地下城地图和内置插件到单\n独模块。　　　　　　　　　　　　\n\n用户可以从各大知名的游戏站点下载\n我们的插件可能只包含了 Atlas 核心\n功能以及大灾变地图。　　　　　　\n\n用户如果想下载全部旧地下城地图和\n全部我们制作的 Atlas 其他模块需要\n单独下载。　　　　　　　　　　　\n\n阅读更多信息在下面的论坛主题：\nhttp://www.atlasmod.com/phpBB3/viewtopic.php?t=1522"
+
+L["ATLAS_INFO_12200"] = "重要提示：\n\n由于增加插件文件大小的关注，我们\n移出部分地下城地图和内置插件到单\n独模块。\n\n用户可以从各大知名的游戏站点下载\n我们的插件可能只包含了 Atlas 核心\n功能以及大灾变地图。　　　　　　\n\n用户如果想下载全部旧地下城地图和\n全部我们制作的 Atlas 其他模块需要\n单独下载。\n\n阅读更多信息在下面的论坛主题：\nhttp://www.atlasmod.com/phpBB3/viewtopic.php?t=1522"
 L["ATLAS_INFO_12201"] = "我们最近新增了一个新的 Atlas 插件 - |cff6666ffAtlas 情景战役|cffffffff，用以提供 WoW 5.0 \n起新增的情景战役的地图。\n\n请详见我们的网站以取得更详细的信息，并请记得分别下载并安装此插件。\n|cff6666ffhttp://www.atlasmod.com/|cffffffff"
 
 L["ATLAS_MISSING_MODULE"] = "Atlas 已侦测到遗失的模块/插件："
-
 L["ATLAS_OPEN_ADDON_LIST"] = "打开插件列表"
 
 L["ATLAS_OPEN_ACHIEVEMENT"] = "点击打开成就详情。"
@@ -381,7 +339,6 @@ L["Wave 12"] = "第12波"
 L["Wave 18"] = "第18波"
 L["MapsNotFound"] = "当前选定的地下城没有 \n与之相对应的地图图像。 \n\n请确认已经安装 \n相应的 Atlas 地图模块。"
 L["PossibleMissingModule"] = "它们可能来自以下模块："
-
 L["Transport"] = "传送点"
 L["Profile Options"] = "配置文件选项"
 --Map sections

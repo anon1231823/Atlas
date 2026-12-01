@@ -45,44 +45,9 @@ end
 
 if L then
 
-L["ATLAS_NO_MODULE_OR_PLUGIN_NEW"] = [=[|cffffd200Atlas richiede un pacchetto di mappe|r
+L["ATLAS_NO_MODULE_OR_PLUGIN_NEW"] = "|cffffd200Atlas richiede un pacchetto di mappe|r\n\n\nAtlas è un visualizzatore di mappe e non include mappe. Non è stato rilevato alcun pacchetto di mappe o plugin attivo.\n\n\nPer consultare le mappe di Kalimdor e dei Regni Orientali, installa separatamente questo addon:\n|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r\n\n\nI nomi dei pacchetti di mappe descrivono le mappe incluse, non il client di WoW supportato. Scegli il file adatto alla tua versione di WoW.\n\n\nSe hai già installato un pacchetto di mappe, assicurati che sia Atlas sia il pacchetto siano attivati nell'elenco degli addon del tuo personaggio."
 
-
-Atlas è un visualizzatore di mappe e non include mappe. Non è stato rilevato alcun pacchetto di mappe o plugin attivo.
-
-
-Per consultare le mappe di Kalimdor e dei Regni Orientali, installa separatamente questo addon:
-|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r
-
-
-I nomi dei pacchetti di mappe descrivono le mappe incluse, non il client di WoW supportato. Scegli il file adatto alla tua versione di WoW.
-
-
-Se hai già installato un pacchetto di mappe, assicurati che sia Atlas sia il pacchetto siano attivati nell'elenco degli addon del tuo personaggio.]=]
-
-L["ATLAS_MAP_PACK_GUIDE_TEXT"] = [=[|cffffd2001. Scegli un pacchetto di mappe|r
-
-Atlas è un visualizzatore di mappe e non include mappe. Installa almeno un pacchetto di mappe o un plugin compatibile per poter consultare le mappe.
-
-Visita la pagina "Atlas Map Packs and Plugins" utilizzando l'indirizzo riportato qui sotto. Troverai i link per scaricare i pacchetti disponibili, le istruzioni di installazione e i suggerimenti per la risoluzione dei problemi.
-
-Per consultare le mappe di Kalimdor e dei Regni Orientali, scegli:
-|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r
-Questo pacchetto di mappe si chiamava precedentemente Atlas Classic WoW.
-
-|cffffd2002. Scegli il download adatto alla tua versione di WoW|r
-
-I nomi dei pacchetti di mappe descrivono le mappe incluse, non il client di WoW supportato. Controlla i file disponibili per ciascun progetto e scegli un download compatibile con il tuo client e la tua versione del gioco.
-
-Devi installare solo i pacchetti contenenti le mappe che desideri utilizzare.
-
-|cffffd2003. Attiva Atlas e il pacchetto di mappe|r
-
-Se WoW è in esecuzione durante l'installazione, riavvia il gioco al termine. Nell'elenco degli addon del tuo personaggio, assicurati che sia Atlas sia il pacchetto di mappe siano attivati.
-
-|cffffd200Non vedi ancora le mappe?|r
-
-Consulta la sezione dedicata alla risoluzione dei problemi nella pagina "Atlas Map Packs and Plugins". Se segnali un problema, includi la tua versione di WoW, la versione di Atlas, i nomi e le versioni dei pacchetti di mappe installati e gli eventuali messaggi di errore Lua.]=]
+L["ATLAS_MAP_PACK_GUIDE_TEXT"] = "|cffffd2001. Scegli un pacchetto di mappe|r\n\nAtlas è un visualizzatore di mappe e non include mappe. Installa almeno un pacchetto di mappe o un plugin compatibile per poter consultare le mappe.\n\nVisita la pagina \"Atlas Map Packs and Plugins\" utilizzando l'indirizzo riportato qui sotto. Troverai i link per scaricare i pacchetti disponibili, le istruzioni di installazione e i suggerimenti per la risoluzione dei problemi.\n\nPer consultare le mappe di Kalimdor e dei Regni Orientali, scegli:\n|cff66ccffAtlas Kalimdor & Eastern Kingdoms|r\nQuesto pacchetto di mappe si chiamava precedentemente Atlas Classic WoW.\n\n|cffffd2002. Scegli il download adatto alla tua versione di WoW|r\n\nI nomi dei pacchetti di mappe descrivono le mappe incluse, non il client di WoW supportato. Controlla i file disponibili per ciascun progetto e scegli un download compatibile con il tuo client e la tua versione del gioco.\n\nDevi installare solo i pacchetti contenenti le mappe che desideri utilizzare.\n\n|cffffd2003. Attiva Atlas e il pacchetto di mappe|r\n\nSe WoW è in esecuzione durante l'installazione, riavvia il gioco al termine. Nell'elenco degli addon del tuo personaggio, assicurati che sia Atlas sia il pacchetto di mappe siano attivati.\n\n|cffffd200Non vedi ancora le mappe?|r\n\nConsulta la sezione dedicata alla risoluzione dei problemi nella pagina \"Atlas Map Packs and Plugins\". Se segnali un problema, includi la tua versione di WoW, la versione di Atlas, i nomi e le versioni dei pacchetti di mappe installati e gli eventuali messaggi di errore Lua."
 
 L["ATLAS_MAP_PACK_GUIDE_URL_LABEL"] = "Download dei pacchetti di mappe e guida all'installazione:"
 
