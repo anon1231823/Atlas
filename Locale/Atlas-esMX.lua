@@ -116,7 +116,7 @@ L["ATLAS_MAP_PACK_GUIDE_URL_LABEL"] = "Descargas de paquetes de mapas y guía de
 L["ATLAS_MAP_PACK_GUIDE_COPY_HINT"] = "Haz clic en la dirección para seleccionarla y luego cópiala y pégala en tu navegador."
 L["ATLAS_BUTTON_CLOSE"] = "Cerrar"
 L["ATLAS_LDB_HINT"] = "Haz clic izquierdo para abrir Atlas.\nHaz clic central para opciones.\nHaz clic derecho para mostrar el menú."
-L["ATLAS_MINIMAPLDB_HINT"] = "Haz clic izquierdo para abrir Atlas.\Haz clic derecho para mostrar las opciones.\nHaz clic izquierdo y arrastrar para mover este botón."
+L["ATLAS_MINIMAPLDB_HINT"] = "Haz clic izquierdo para abrir Atlas.\nHaz clic derecho para mostrar las opciones.\nHaz clic izquierdo y arrastrar para mover este botón."
 
 L["ATLAS_OPTIONS_CATDD"] = "Ordenar los mapas de mazmorra por:"
 L["ATLAS_DDL_CONTINENT"] = "Continente"
