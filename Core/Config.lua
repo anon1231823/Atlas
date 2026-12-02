@@ -111,7 +111,7 @@ local function getAboutPanel()
 								author = {
 									order = 23,
 									type = "group",
-									name = L["Author"],
+									name = L["Authors"],
 									width = "full",
 									args = {
 										author_desc = {

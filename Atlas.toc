@@ -39,7 +39,7 @@
 ## Category-zhCN: 地图
 ## Category-zhTW: 地圖
 ## X-Category: Map & Minimap
-## X-Credits: Dan Gilbert, Lothaer, Dynaletik, dubcat, Niflheim, Daviesh, Resike, ananhaid, diablohudream, dokcharlie, netaras, eugene.filatov, gonnym, maqjav, mr.kevin.fischer, nihlolino, peter.retzer, s8095324, StingerSoft, yeachan1, anon
+## X-Credits: Dan Gilbert, Lothaer, Dynaletik, dubcat (deadca7), Niflheim, Daviesh, Resike, ananhaid, diablohudream, dokcharlie, netaras, eugene.filatov, gonnym, maqjav, mr.kevin.fischer, nihlolino, peter.retzer, s8095324, StingerSoft, yeachan1, anon
 ## X-Date: @project-date-iso@
 ## X-License: GPLv2
 ## X-Localizations: enUS, deDE, esES, esMX, frFR, ruRU, zhTW, zhCN, ptBR, koKR

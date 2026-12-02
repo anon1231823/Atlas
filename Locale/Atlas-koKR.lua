@@ -228,6 +228,7 @@ L["Click to open the corresponding World Map"] = "클릭하면 해당 세계 지
 --L["AddonList frame is not available."] = "AddonList frame is not available."
 
 L["About"] = "정보"
+L["Authors"] = "제작자"
 L["Options"] = "옵션"
 L["Addon Info"] = "애드온 정보"
 L["CREDITS"] = "제작진"
