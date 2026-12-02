@@ -228,6 +228,7 @@ L["Click to open the corresponding World Map"] = "Нажмите, чтобы о�
 --L["AddonList frame is not available."] = "AddonList frame is not available."
 
 L["About"] = "Об аддоне"
+L["Authors"] = "Авторы"
 L["Options"] = "Настройки"
 L["Addon Info"] = "Информация об аддоне"
 L["CREDITS"] = "Благодарности"

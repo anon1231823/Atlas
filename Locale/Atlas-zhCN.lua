@@ -227,6 +227,7 @@ L["Cannot open the AddOns window during combat."] = "战斗中无法打开插件
 L["AddonList frame is not available."] = "插件列表窗口当前不可用。"
 
 L["About"] = "关于"
+L["Authors"] = "作者群"
 L["Options"] = "选项"
 L["Addon Info"] = "插件信息"
 L["CREDITS"] = "鸣谢"

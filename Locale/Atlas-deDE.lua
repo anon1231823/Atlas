@@ -232,6 +232,7 @@ L["Click to open the corresponding World Map"] = "Klicken, um die entsprechende 
 --L["AddonList frame is not available."] = "AddonList frame is not available."
 
 L["About"] = "Über"
+L["Authors"] = "Autoren"
 L["Options"] = "Optionen"
 L["Addon Info"] = "Addon-Info"
 L["CREDITS"] = "Mitwirkende"

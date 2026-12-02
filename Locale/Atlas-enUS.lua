@@ -228,6 +228,7 @@ L["Cannot open the AddOns window during combat."] = "Cannot open the AddOns wind
 L["AddonList frame is not available."] = "AddonList frame is not available."
 
 L["About"] = "About"
+L["Authors"] = "Authors"
 L["Options"] = "Options"
 L["Addon Info"] = "Addon Info"
 L["CREDITS"] = "Credits"

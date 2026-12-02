@@ -234,15 +234,24 @@ end
 -- Atlas Frame Button Templates
 function Templates.CreateCloseButton(name, parent)
 	local f = CreateFrame("Button", name, parent, "UIPanelCloseButton")
-	f:SetSize(20, 20)
-	f:SetPoint("TOPRIGHT", parent, "TOPRIGHT", -2, -14)
+	if (ATLAS_USES_MAINLINE_API) then
+		f:SetSize(20, 20)
+		f:SetPoint("TOPRIGHT", parent, "TOPRIGHT", -2, -14)
+	else
+		f:SetSize(36, 36)
+		f:SetPoint("TOPRIGHT", parent, "TOPRIGHT", 8, -6)
+	end
 	return f
 end
 
 function Templates.CreateLockButton(name, parent)
 	local f = CreateFrame("Button", name, parent)
 	f:SetSize(36, 36)
-	f:SetPoint("RIGHT", _G[parent:GetName().."CloseButton"], "LEFT", 6, 0)
+	if (ATLAS_USES_MAINLINE_API) then
+		f:SetPoint("RIGHT", _G[parent:GetName().."CloseButton"], "LEFT", 6, 0)
+	else
+		f:SetPoint("RIGHT", _G[parent:GetName().."CloseButton"], "LEFT", 14, 0)
+	end
 	f:SetHighlightTexture("Interface\\Buttons\\UI-Panel-MinimizeButton-Highlight", "ADD")
 	f:SetScript("OnEnter", function(self)
 		GameTooltip:SetOwner(self, "ANCHOR_TOPRIGHT")
