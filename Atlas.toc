@@ -4,11 +4,11 @@
 ## Title-deDE: Atlas
 ## Notes-deDE: Kern-Add-on für Atlas-Kartenmodule und Plugins
 ## Title-esES: Atlas
-## Notes-esES: Complemento principal para los módulos de mapas y complementos de Atlas
+## Notes-esES: Addon principal para los módulos de mapas y complementos de Atlas
 ## Title-esMX: Atlas
-## Notes-esMX: Complemento principal para los módulos de mapas y complementos de Atlas
+## Notes-esMX: Addon principal para los módulos de mapas y complementos de Atlas
 ## Title-frFR: Atlas
-## Notes-frFR: Extension principale pour les modules de cartes et les extensions d’Atlas
+## Notes-frFR: Add-on principale pour les modules de cartes et les extensions d’Atlas
 ## Title-itIT: Atlas
 ## Notes-itIT: Addon principale per i moduli delle mappe e i plugin di Atlas
 ## Title-koKR: 아틀라스
@@ -39,7 +39,7 @@
 ## Category-zhCN: 地图
 ## Category-zhTW: 地圖
 ## X-Category: Map & Minimap
-## X-Credits: Dan Gilbert, Lothaer, Dynaletik, dubcat, Niflheim, Daviesh, Resike, ananhaid, diablohudream, dokcharlie, netaras, eugene.filatov, gonnym, maqjav, mr.kevin.fischer, nihlolino, peter.retzer, s8095324, StingerSoft, yeachan1
+## X-Credits: Dan Gilbert, Lothaer, Dynaletik, dubcat, Niflheim, Daviesh, Resike, ananhaid, diablohudream, dokcharlie, netaras, eugene.filatov, gonnym, maqjav, mr.kevin.fischer, nihlolino, peter.retzer, s8095324, StingerSoft, yeachan1, anon
 ## X-Date: @project-date-iso@
 ## X-License: GPLv2
 ## X-Localizations: enUS, deDE, esES, esMX, frFR, ruRU, zhTW, zhCN, ptBR, koKR
