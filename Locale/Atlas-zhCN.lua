@@ -381,7 +381,6 @@ L["Anachronos <Keepers of Time>"] = "阿纳克洛斯 <时光守护者>"
 -- What's New notification (Modules/WhatsNew.lua, Data/WhatsNew.lua)
 L["WHATSNEW_TITLE"] = "Atlas 新功能"
 L["WHATSNEW_STATUS"] = "Atlas 版本：%s"
-L["WHATSNEW_VERSION_HEADER"] = "Atlas v%s"
 L["WHATSNEW_DONT_SHOW_AGAIN"] = "不再提醒"
 L["WHATSNEW_REMIND_LATER"] = "下次再提醒"
 L["WHATSNEW_REOPEN_HINT"] = "之后可以在插件设置的 Atlas 页面重新打开此窗口。"
@@ -389,9 +388,10 @@ L["WHATSNEW_NOTHING"] = "当前没有适用于你游戏版本的更新说明。"
 L["WHATSNEW_OPTIONS_ENABLE"] = "Atlas 更新后显示新功能说明"
 L["WHATSNEW_OPTIONS_ENABLE_TIP"] = "使用新版 Atlas 登录时，显示一次新功能说明。"
 L["WHATSNEW_OPTIONS_SHOW_TIP"] = "显示适用于你当前游戏版本的更新说明。"
--- v1.56.00
-L["WHATSNEW_1_56_00_RELEASE_NOTES"] = "Atlas 更新后会显示新功能说明窗口。选择“不再提醒”后，将不再显示本版本的说明；选择“下次再提醒”，下次登录时会再次显示。"
-L["WHATSNEW_1_56_00_MAP_PACK_GUIDE"] = "重新设计地图包安装指南窗口，正文可以滚动，并提供可复制的安装指南网址。"
-L["WHATSNEW_1_55_01_NEW_MAP_MODULES"] = "我们已经发布了《巨龙时代》、《地心之战》以及《至暗之夜》扩展的地图模块。\n请在 CurseForge 搜索以下插件名称并安装，以获取新地图：\n* Atlas Dragonflight\n* Atlas The War Within\n* Atlas Midnight"
+-- Notice "2026-12-map-modules" (Atlas v1.55.01), see Data/WhatsNew.lua
+L["WHATSNEW_2026_12_TITLE"] = "2026 年 12 月更新"
+L["WHATSNEW_2026_12_RELEASE_NOTES"] = "Atlas 更新后会显示新功能说明窗口。选择“不再提醒”后，将不再显示本版本的说明；选择“下次再提醒”，下次登录时会再次显示。"
+L["WHATSNEW_2026_12_MAP_PACK_GUIDE"] = "重新设计地图包安装指南窗口，正文可以滚动，并提供可复制的安装指南网址。"
+L["WHATSNEW_2026_12_NEW_MAP_MODULES"] = "我们已经发布了《巨龙时代》、《地心之战》以及《至暗之夜》扩展的地图模块。\n请在 CurseForge 搜索以下插件名称并安装，以获取新地图：\n* Atlas Dragonflight\n* Atlas The War Within\n* Atlas Midnight"
 end
 

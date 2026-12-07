@@ -53,7 +53,7 @@ local AceGUI = LibStub("AceGUI-3.0")
 local C_Timer = _G.C_Timer
 local InCombatLockdown = _G.InCombatLockdown
 local GetBuildInfo = _G.GetBuildInfo
-local format, ipairs, type, select, tonumber = string.format, ipairs, type, select, tonumber
+local format, ipairs, pairs, type, select, tonumber, print = string.format, ipairs, pairs, type, select, tonumber, print
 local tinsert, tconcat = table.insert, table.concat
 
 ---@class AtlasWhatsNewModule: AceModule, AceEvent-3.0
@@ -123,14 +123,22 @@ local function localize(key)
 end
 WhatsNew.Localize = localize
 
+-- Locale keys referenced by Data/WhatsNew.lua that have no text at all.
+-- Filled by CollectNotices; reported in development copies and by the tests.
+---@type table<string, string> [key] = notice id
+WhatsNew.missingKeys = {}
+
+---@alias AtlasWhatsNewEntry { notice: AtlasWhatsNewNotice, title: string?, lines: string[] }
+
 -- Builds the notices that apply to this client, each with its visible lines.
 ---@param notices AtlasWhatsNewNotice[]
 ---@param client AtlasClient
 ---@param build number
 ---@param seen table<string, boolean>? when given, notices in this set are skipped
----@return { notice: AtlasWhatsNewNotice, lines: string[] }[]
+---@return AtlasWhatsNewEntry[]
 function WhatsNew:CollectNotices(notices, client, build, seen)
 	local result = {}
+	local missing = self.missingKeys
 	for _, notice in ipairs(notices or {}) do
 		if not (seen and seen[notice.id]) and self:IsClientMatch(notice, client, build) then
 			local lines = {}
@@ -139,29 +147,52 @@ function WhatsNew:CollectNotices(notices, client, build, seen)
 					local text = localize(item.key)
 					if text then
 						tinsert(lines, text)
+					else
+						missing[item.key or "?"] = notice.id
 					end
 				end
 			end
 			if #lines > 0 then
-				tinsert(result, { notice = notice, lines = lines })
+				local title = notice.title and localize(notice.title)
+				if notice.title and not title then
+					missing[notice.title] = notice.id
+				end
+				tinsert(result, { notice = notice, title = title, lines = lines })
 			end
 		end
 	end
 	return result
 end
 
----@param entries { notice: AtlasWhatsNewNotice, lines: string[] }[]
+-- Converts entries into display blocks: a header per notice, then one block
+-- per feature line, so every line gets its own label in the window.
+---@param entries AtlasWhatsNewEntry[]
+---@return AtlasPopupTextBlock[]
+function WhatsNew:BuildBlocks(entries)
+	local blocks = {}
+	for i, entry in ipairs(entries) do
+		if i > 1 then
+			tinsert(blocks, { spacer = true })
+		end
+		if entry.title then
+			tinsert(blocks, { text = HEADER_COLOR..entry.title.."|r", font = _G.GameFontNormalLarge })
+		end
+		for _, line in ipairs(entry.lines) do
+			tinsert(blocks, { text = BULLET..line })
+		end
+	end
+	return blocks
+end
+
+-- Plain-text form of the entries, e.g. for chat output or tests.
+---@param entries AtlasWhatsNewEntry[]
 ---@return string
 function WhatsNew:FormatEntries(entries)
-	local blocks = {}
-	for _, entry in ipairs(entries) do
-		local block = { HEADER_COLOR..format(L["WHATSNEW_VERSION_HEADER"], entry.notice.version).."|r" }
-		for _, line in ipairs(entry.lines) do
-			tinsert(block, BULLET..line)
-		end
-		tinsert(blocks, tconcat(block, "\n"))
+	local out = {}
+	for _, block in ipairs(self:BuildBlocks(entries)) do
+		tinsert(out, block.spacer and "" or block.text)
 	end
-	return tconcat(blocks, "\n\n")
+	return tconcat(out, "\n")
 end
 
 -- ----------------------------------------------------------------------------
@@ -183,12 +214,12 @@ function WhatsNew:MarkSeen(entries)
 	state.snoozed = false
 end
 
----@return { notice: AtlasWhatsNewNotice, lines: string[] }[]
+---@return AtlasWhatsNewEntry[]
 function WhatsNew:GetPending()
 	return self:CollectNotices(private.WhatsNewNotices, private.Client, getBuild(), self:GetState().seen)
 end
 
----@return { notice: AtlasWhatsNewNotice, lines: string[] }[]
+---@return AtlasWhatsNewEntry[]
 function WhatsNew:GetAll()
 	return self:CollectNotices(private.WhatsNewNotices, private.Client, getBuild(), nil)
 end
@@ -196,7 +227,7 @@ end
 -- ----------------------------------------------------------------------------
 -- Window
 -- ----------------------------------------------------------------------------
----@param entries { notice: AtlasWhatsNewNotice, lines: string[] }[]
+---@param entries AtlasWhatsNewEntry[]
 ---@param pending boolean true for the automatic window, false for history
 function WhatsNew:ShowWindow(entries, pending)
 	local Popup = addon:GetModule("StaticPopup")
@@ -215,8 +246,8 @@ function WhatsNew:ShowWindow(entries, pending)
 		end,
 	})
 
-	local text = #entries > 0 and self:FormatEntries(entries) or L["WHATSNEW_NOTHING"]
-	Popup:AddScrollText(window, text, pending and 270 or 310)
+	local blocks = #entries > 0 and self:BuildBlocks(entries) or { { text = L["WHATSNEW_NOTHING"] } }
+	Popup:AddScrollBlocks(window, blocks, pending and 270 or 310)
 
 	if pending then
 		local dismiss = AceGUI:Create("Button")
@@ -245,7 +276,13 @@ function WhatsNew:ShowWindow(entries, pending)
 		window:AddChild(hint)
 	end
 
-	window:Show()
+	Popup:PresentWindow(window)
+
+--@do-not-package@
+	for key, id in pairs(self.missingKeys) do
+		print(format("|cffff6666Atlas What's New:|r notice %q uses locale key %q, which has no text.", id, key))
+	end
+--@end-do-not-package@
 end
 
 -- Opens every notice that applies to this client, including dismissed ones.

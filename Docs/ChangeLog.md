@@ -10,7 +10,7 @@
 
 ## Change Log
 
-### v1.56.00 (Unreleased)
+### v1.55.01 (Unreleased)
 
 - Added a What's New window that opens once after an update and lists the new features in the user's language
   - Notices are defined in `Data/WhatsNew.lua`; each notice and each feature line can be limited to specific game clients (`retail`, `classicEra`, `tbc`, `cataclysm`, `mists`, `forever`, `progressionClassic`, `anyClassic`) and to an interface build range

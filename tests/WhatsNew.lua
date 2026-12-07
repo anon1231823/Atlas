@@ -14,17 +14,18 @@ GetBuildInfo = function() return "12.1.7", "60000", "Dec 1 2026", build end
 local inCombat = false
 InCombatLockdown = function() return inCombat end
 local timers = {}
-C_Timer = { After = function(_, fn) timers[#timers + 1] = fn end }
+-- Zero-delay timers (relayout after Show) run at once; others are queued
+C_Timer = { After = function(delay, fn) if delay == 0 then fn() else timers[#timers + 1] = fn end end }
 UISpecialFrames = {}
 StaticPopupDialogs = {}
 StaticPopup_Show = function(name, text) return { name = name, text = text } end
 ShowUIPanel = function() end
 CLOSE, OKAY = "Close", "Okay"
-GameFontHighlight, GameFontDisableSmall = {}, {}
+GameFontHighlight, GameFontDisableSmall, GameFontNormalLarge = {}, {}, {}
 ATLAS_VERSION = "1.56.00"
 
 local L = setmetatable({}, { __index = function(_, k) return k end })
-L["WHATSNEW_VERSION_HEADER"] = "Atlas v%s"
+L["TITLE_2"] = "Second update"
 L["WHATSNEW_STATUS"] = "Atlas version: %s"
 L["ALL"] = "All clients line"
 L["RETAIL"] = "Retail line"
@@ -35,7 +36,8 @@ L["OLD"] = "Old notice line"
 -- Fake AceGUI: every widget records its children and callbacks.
 local created = {}
 local function newWidget(kind)
-	local w = { type = kind, children = {}, callbacks = {}, frame = {}, shown = false }
+	local w = { type = kind, children = {}, callbacks = {}, shown = false }
+	w.frame = { IsShown = function() return w.shown end }
 	function w:AddChild(c) self.children[#self.children + 1] = c end
 	function w:ReleaseChildren() self.children = {} end
 	function w:SetCallback(name, fn) self.callbacks[name] = fn end
@@ -77,14 +79,14 @@ local private = {
 	addon_name = "Atlas",
 	Client = { isRetail = true, isAnyClassic = false },
 	WhatsNewNotices = {
-		{ id = "2", version = "2.00", items = {
+		{ id = "2", title = "TITLE_2", items = {
 			{ key = "ALL" },
 			{ key = "RETAIL", clients = { "retail" } },
 			{ key = "CLASSIC", clients = { "anyClassic" } },
 			{ key = "NEW_BUILD", minBuild = 120200 },
 			{ key = "MISSING_TRANSLATION" },
 		} },
-		{ id = "1", version = "1.00", clients = { "classicEra" }, items = { { key = "OLD" } } },
+		{ id = "1", clients = { "classicEra" }, items = { { key = "OLD" } } },
 	},
 }
 
@@ -124,7 +126,12 @@ entries = WhatsNew:CollectNotices(private.WhatsNewNotices, era, 11509, { ["2"] =
 assert(#entries == 1 and entries[1].notice.id == "1")
 
 local text = WhatsNew:FormatEntries(WhatsNew:CollectNotices(private.WhatsNewNotices, retail, build))
-assert(text == "|cffffd200Atlas v2.00|r\n- All clients line\n- Retail line", text)
+assert(text == "|cffffd200Second update|r\n- All clients line\n- Retail line", text)
+assert(WhatsNew.missingKeys.MISSING_TRANSLATION == "2", "missing keys are reported")
+
+-- Notice without a title: no header, lines only; spacer between notices
+text = WhatsNew:FormatEntries(WhatsNew:CollectNotices(private.WhatsNewNotices, era, 11509))
+assert(text == "|cffffd200Second update|r\n- All clients line\n- Classic line\n\n- Old notice line", text)
 
 -- ---------------------------------------------------------------------------
 -- Fresh install marks shipped notices as seen
@@ -217,5 +224,32 @@ assert(shown.name == "ATLAS_OLD_MODULES" and shown.text:find("AtlasQuest, 4.00",
 assert(Popup:ShowDialog("UNKNOWN", "x") == nil)
 Popup:ShowMapPackGuide()
 assert(_G.AtlasMapPackGuideFrame and #UISpecialFrames == 2)
+
+-- ---------------------------------------------------------------------------
+-- Real data: every key in Data/WhatsNew.lua exists in Locale/Atlas-enUS.lua
+-- ---------------------------------------------------------------------------
+local real = {}
+assert(loadfile(path("Data", "WhatsNew.lua")))("Atlas", real)
+local enUS = assert(io.open(path("Locale", "Atlas-enUS.lua"), "rb")):read("*a")
+local ids = {}
+for _, notice in ipairs(real.WhatsNewNotices) do
+	assert(type(notice.id) == "string" and notice.id ~= "", "notice needs an id")
+	assert(not ids[notice.id], "duplicate notice id "..notice.id)
+	ids[notice.id] = true
+	assert(notice.version == nil, "use `title` instead of `version` in notice "..notice.id)
+	local keys = { notice.title }
+	for _, item in ipairs(notice.items) do
+		keys[#keys + 1] = item.key
+		for _, token in ipairs(item.clients or {}) do
+			assert(WhatsNew.CLIENT_TOKENS[token], "unknown client token "..token.." in "..notice.id)
+		end
+	end
+	for _, token in ipairs(notice.clients or {}) do
+		assert(WhatsNew.CLIENT_TOKENS[token], "unknown client token "..token.." in "..notice.id)
+	end
+	for _, key in ipairs(keys) do
+		assert(enUS:find('\n%s*L%["'..key:gsub("%p", "%%%0")..'"%]%s*='), "Locale/Atlas-enUS.lua has no "..key.." (notice "..notice.id..")")
+	end
+end
 
 print("What's New tests passed")

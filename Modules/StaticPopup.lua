@@ -58,7 +58,7 @@ local UISpecialFrames = _G.UISpecialFrames
 local CLOSE = _G.CLOSE
 local OKAY = _G.OKAY
 local print = _G.print
-local pairs, type, tinsert, tconcat = pairs, type, table.insert, table.concat
+local pairs, ipairs, type, tinsert, tconcat = pairs, ipairs, type, table.insert, table.concat
 
 ---@class AtlasPopupModule: AceModule
 local Popup = addon:NewModule("StaticPopup")
@@ -227,12 +227,19 @@ function Popup:CreateWindow(name, options)
 	return window
 end
 
--- Adds a fixed-height scroll area with a single full-width label.
+---@class AtlasPopupTextBlock
+---@field text string?
+---@field font table? font object, defaults to GameFontHighlight
+---@field spacer boolean? adds an empty gap instead of text
+
+-- Adds a fixed-height scroll area with one full-width label per block.
+-- Separate labels keep each paragraph measured on its own, so a long block
+-- cannot push the following ones out of view.
 ---@param parent table AceGUI container
----@param text string
+---@param blocks AtlasPopupTextBlock[]
 ---@param height number
 ---@return table scroll AceGUI ScrollFrame widget
-function Popup:AddScrollText(parent, text, height)
+function Popup:AddScrollBlocks(parent, blocks, height)
 	local holder = AceGUI:Create("SimpleGroup")
 	holder:SetFullWidth(true)
 	holder:SetHeight(height)
@@ -243,13 +250,40 @@ function Popup:AddScrollText(parent, text, height)
 	scroll:SetLayout("List")
 	holder:AddChild(scroll)
 
-	local label = AceGUI:Create("Label")
-	label:SetFullWidth(true)
-	label:SetFontObject(_G.GameFontHighlight)
-	label:SetText(text)
-	scroll:AddChild(label)
+	for _, block in ipairs(blocks) do
+		local label = AceGUI:Create("Label")
+		label:SetFullWidth(true)
+		if block.spacer then
+			label:SetText(" ")
+		else
+			label:SetFontObject(block.font or _G.GameFontHighlight)
+			label:SetText(block.text or "")
+		end
+		scroll:AddChild(label)
+	end
 
 	return scroll
+end
+
+-- Adds a fixed-height scroll area with a single full-width label.
+---@param parent table AceGUI container
+---@param text string
+---@param height number
+---@return table scroll AceGUI ScrollFrame widget
+function Popup:AddScrollText(parent, text, height)
+	return self:AddScrollBlocks(parent, { { text = text } }, height)
+end
+
+-- Shows a window and lays it out again on the next frame, once the frame has
+-- its final size, so wrapped labels get their correct height.
+---@param window table AceGUI Frame widget
+function Popup:PresentWindow(window)
+	window:Show()
+	C_Timer.After(0, function()
+		if window.frame:IsShown() then
+			window:DoLayout()
+		end
+	end)
 end
 
 -- Adds a read-only, selectable URL box so users can copy the address.
@@ -288,7 +322,7 @@ function Popup:ShowMapPackGuide()
 	self:AddScrollText(window, L["ATLAS_MAP_PACK_GUIDE_TEXT"], 330)
 	self:AddCopyBox(window, L["ATLAS_MAP_PACK_GUIDE_URL_LABEL"], MAP_PACK_GUIDE_URL)
 
-	window:Show()
+	self:PresentWindow(window)
 end
 
 -- ----------------------------------------------------------------------------

@@ -20,7 +20,7 @@
 
 ---@class AtlasWhatsNewNotice
 ---@field id string unique, permanent id saved after "Don't show again"
----@field version string Atlas version shown as the section header
+---@field title string locale key of the section header
 ---@field clients AtlasClientToken[]? limit the whole notice to these game clients
 ---@field minBuild number? lowest interface number, inclusive
 ---@field maxBuild number? highest interface number, inclusive
