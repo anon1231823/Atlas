@@ -392,6 +392,6 @@ L["WHATSNEW_OPTIONS_SHOW_TIP"] = "显示适用于你当前游戏版本的更新�
 -- v1.56.00
 L["WHATSNEW_1_56_00_RELEASE_NOTES"] = "Atlas 更新后会显示新功能说明窗口。选择“不再提醒”后，将不再显示本版本的说明；选择“下次再提醒”，下次登录时会再次显示。"
 L["WHATSNEW_1_56_00_MAP_PACK_GUIDE"] = "重新设计地图包安装指南窗口，正文可以滚动，并提供可复制的安装指南网址。"
-L["WHATSNEW_1_56_00_CLASSIC_CLOSE_BUTTON"] = "修正 Classic 版本中 Atlas 窗口关闭和锁定按钮的大小与位置。"
+L["WHATSNEW_1_55_01_NEW_MAP_MODULES"] = "我们已经发布了《巨龙时代》、《地心之战》以及《至暗之夜》扩展的地图模块。\n请在 CurseForge 搜索以下插件名称并安装，以获取新地图：\n* Atlas Dragonflight\n* Atlas The War Within\n* Atlas Midnight"
 end
 

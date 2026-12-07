@@ -57,12 +57,12 @@ local _, private = ...
 ---@type AtlasWhatsNewNotice[]
 private.WhatsNewNotices = {
 	{
-		id = "1.56.00",
-		version = "1.56.00",
+		id = "1.55.01",
+		version = "1.55.01",
 		items = {
-			{ key = "WHATSNEW_1_56_00_RELEASE_NOTES" },
-			{ key = "WHATSNEW_1_56_00_MAP_PACK_GUIDE" },
-			{ key = "WHATSNEW_1_56_00_CLASSIC_CLOSE_BUTTON", clients = { "anyClassic" } },
+			{ key = "WHATSNEW_1_55_01_RELEASE_NOTES" },
+			{ key = "WHATSNEW_1_55_01_MAP_PACK_GUIDE" },
+			{ key = "WHATSNEW_1_55_01_CLASSIC_CLOSE_BUTTON", clients = { "retail" } },
 		},
 	},
 }
