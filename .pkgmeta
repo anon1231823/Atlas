@@ -50,3 +50,4 @@ ignore:
     - Images/PSD
     - Annotations.lua
     - tests
+    - Docs/CurseForge-Project.md
