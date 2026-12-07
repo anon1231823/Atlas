@@ -10,6 +10,18 @@
 
 ## Change Log
 
+### v1.56.00 (Unreleased)
+
+- Added a What's New window that opens once after an update and lists the new features in the user's language
+  - Notices are defined in `Data/WhatsNew.lua`; each notice and each feature line can be limited to specific game clients (`retail`, `classicEra`, `tbc`, `cataclysm`, `mists`, `forever`, `progressionClassic`, `anyClassic`) and to an interface build range
+  - Notice text lives in the locale files under `WHATSNEW_*` keys
+  - "Don't show again" hides a notice permanently; "Remind me later" shows it again at the next login (not on /reload)
+  - Fresh installs skip notices from earlier versions
+  - Can be turned off in Options, and reopened from the About panel
+- Migrated `Modules/StaticPopup.lua` to an AceAddon module; all Atlas popups now go through it, including the outdated-module dialog previously in `Core/UI.lua`
+- Rebuilt the Map Pack Guide window with AceGUI-3.0
+- Added AceEvent-3.0 to the bundled libraries
+
 ### v1.55.00 (Dec. 01, 2026)
 
 - Added support for the latest World of Warcraft patch 12.1.7

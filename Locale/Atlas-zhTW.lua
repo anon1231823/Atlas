@@ -376,5 +376,21 @@ L["Arazmodu <The Scale of Sands>"] = "阿拉斯莫杜 <流沙之鱗>"
 L["Andormu <Keepers of Time>"] = "安杜姆 <時光守望者>"
 L["Nozari <Keepers of Time>"] = "諾札瑞 <時光守望者>"
 L["Anachronos <Keepers of Time>"] = "安納克羅斯 <時光守望者>"
+
+-- What's New notification (Modules/WhatsNew.lua, Data/WhatsNew.lua)
+L["WHATSNEW_TITLE"] = "Atlas 新功能"
+L["WHATSNEW_STATUS"] = "Atlas 版本：%s"
+L["WHATSNEW_VERSION_HEADER"] = "Atlas v%s"
+L["WHATSNEW_DONT_SHOW_AGAIN"] = "不再提醒"
+L["WHATSNEW_REMIND_LATER"] = "下次再提醒"
+L["WHATSNEW_REOPEN_HINT"] = "之後可以在插件設定的 Atlas 頁面重新開啟這個視窗。"
+L["WHATSNEW_NOTHING"] = "目前沒有適用於你遊戲版本的更新說明。"
+L["WHATSNEW_OPTIONS_ENABLE"] = "Atlas 更新後顯示新功能說明"
+L["WHATSNEW_OPTIONS_ENABLE_TIP"] = "使用新版 Atlas 登入時，顯示一次新功能說明。"
+L["WHATSNEW_OPTIONS_SHOW_TIP"] = "顯示適用於你目前遊戲版本的更新說明。"
+-- v1.56.00
+L["WHATSNEW_1_56_00_RELEASE_NOTES"] = "Atlas 更新後會顯示新功能說明視窗。選擇「不再提醒」後，就不會再顯示這一版的說明；選擇「下次再提醒」，下次登入時會再次顯示。"
+L["WHATSNEW_1_56_00_MAP_PACK_GUIDE"] = "重新設計地圖包安裝指引視窗，內文可以捲動，並提供可複製的安裝指引網址。"
+L["WHATSNEW_1_56_00_CLASSIC_CLOSE_BUTTON"] = "修正 Classic 版本中，Atlas 視窗關閉與鎖定按鈕的大小和位置。"
 end
 

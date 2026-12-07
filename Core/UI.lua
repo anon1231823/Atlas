@@ -73,14 +73,6 @@ local function startMoving(self)
 	end
 end
 
-StaticPopupDialogs["ATLAS_OLD_MODULES"] = {
-	text = "%s",
-	button1 = OKAY,
-	preferredWidth = 550,
-	whileDead = false,
-	hideOnEscape = true,
-}
-
 local function process_Deprecated()
 	local Deprecated_List = addon.constants.deprecatedList
 
@@ -115,13 +107,13 @@ local function process_Deprecated()
 		end
 	end
 	if #OldList > 0 then
-		local textList = ""
+		local entries = {}
 		for _, v in pairs(OldList) do
-			textList = textList.."\n"..v..", "..GetAddOnMetadata(v, "Version")
+			tinsert(entries, v..", "..GetAddOnMetadata(v, "Version"))
 			--DisableAddOn(v)
 		end
 
-		StaticPopup_Show("ATLAS_OLD_MODULES", L["ATLAS_DEP_MSG1"].."\n"..L["ATLAS_DEP_MSG3"].."\n|cff6666ff"..textList.."|r\n\n"..L["ATLAS_DEP_MSG4"])
+		addon:GetModule("StaticPopup"):ShowOutdatedModules(entries)
 	end
 end
 

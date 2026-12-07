@@ -8,6 +8,29 @@
 ---@field Fonts table
 ---@field Templates table
 ---@field UI table
+---@field WhatsNewNotices AtlasWhatsNewNotice[]
+
+---@alias AtlasClientToken "retail"|"classicEra"|"tbc"|"cataclysm"|"mists"|"forever"|"progressionClassic"|"anyClassic"
+
+---@class AtlasWhatsNewItem
+---@field key string locale key of the feature line
+---@field clients AtlasClientToken[]? limit the line to these game clients
+---@field minBuild number? lowest interface number, inclusive
+---@field maxBuild number? highest interface number, inclusive
+
+---@class AtlasWhatsNewNotice
+---@field id string unique, permanent id saved after "Don't show again"
+---@field version string Atlas version shown as the section header
+---@field clients AtlasClientToken[]? limit the whole notice to these game clients
+---@field minBuild number? lowest interface number, inclusive
+---@field maxBuild number? highest interface number, inclusive
+---@field items AtlasWhatsNewItem[]
+
+---@class AtlasWhatsNewState
+---@field enabled boolean
+---@field initialized boolean
+---@field snoozed boolean
+---@field seen table<string, boolean>
 
 ---@class AtlasClient
 ---@field projectID number
@@ -49,6 +72,7 @@
 ---@field db AtlasDataModuleDB?
 
 ---@class AtlasAddon : AceAddon
+---@field isFreshInstall boolean true when AtlasDB did not exist before this session
 ---@field db table
 ---@field constants table
 ---@field Client AtlasClient

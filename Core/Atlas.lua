@@ -525,7 +525,7 @@ end
 
 local function isModuleOrPluginLoaded()
 	if (ATLAS_MODULE_MENUS == 0 and ATLAS_PLUGIN_MENUS == 0) then
-		StaticPopup_Show("ATLAS_NO_MODULE_OR_PLUGIN_NEW", L["ATLAS_NO_MODULE_OR_PLUGIN_NEW"])
+		addon:GetModule("StaticPopup"):ShowNoMapPack()
 
 		LDB.OnTooltipShow = function(tooltip)
 			if not tooltip or not tooltip.AddLine then return end
@@ -1602,12 +1602,7 @@ local function check_Modules()
 		end
 	end
 	if (#List > 0) then
-		local textList = ""
-		for _, str in pairs(List) do
-			textList = textList.."\n"..str
-		end
-
-		StaticPopup_Show("ATLAS_MISSING_MODULE", L["ATLAS_MISSING_MODULE"].."\n|cff6666ff"..textList.."|r\n")
+		addon:GetModule("StaticPopup"):ShowMissingModules(List)
 	end
 end
 
@@ -1649,6 +1644,8 @@ end
 -- ///////////////////////////////////////////////////////
 -- Called when the addon is first loaded, initializes saved variables and sets up the Atlas frame
 function addon:OnInitialize()
+	-- No saved variables yet means Atlas has never run on this client
+	self.isFreshInstall = (_G.AtlasDB == nil)
 	self.db = AceDB:New("AtlasDB", addon.constants.defaults, true)
 
 	profile = self.db.profile

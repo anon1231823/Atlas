@@ -379,5 +379,21 @@ L["Arazmodu <The Scale of Sands>"] = "Arazmodu <The Scale of Sands>"
 L["Andormu <Keepers of Time>"] = "Andormu <Keepers of Time>"
 L["Nozari <Keepers of Time>"] = "Nozari <Keepers of Time>"
 L["Anachronos <Keepers of Time>"] = "Anachronos <Keepers of Time>"
+
+-- What's New notification (Modules/WhatsNew.lua, Data/WhatsNew.lua)
+L["WHATSNEW_TITLE"] = "What's New in Atlas"
+L["WHATSNEW_STATUS"] = "Atlas version: %s"
+L["WHATSNEW_VERSION_HEADER"] = "Atlas v%s"
+L["WHATSNEW_DONT_SHOW_AGAIN"] = "Don't show again"
+L["WHATSNEW_REMIND_LATER"] = "Remind me later"
+L["WHATSNEW_REOPEN_HINT"] = "You can reopen this window from the Atlas page in the AddOns settings."
+L["WHATSNEW_NOTHING"] = "There are no release notes for your game client."
+L["WHATSNEW_OPTIONS_ENABLE"] = "Show What's New after Atlas updates"
+L["WHATSNEW_OPTIONS_ENABLE_TIP"] = "Show the new features once when you log in with a new version of Atlas."
+L["WHATSNEW_OPTIONS_SHOW_TIP"] = "Show the release notes that apply to your game client."
+-- v1.56.00
+L["WHATSNEW_1_56_00_RELEASE_NOTES"] = "Atlas now shows a What's New window after an update. Choose \"Don't show again\" to hide the notes for this version, or \"Remind me later\" to see them again at your next login."
+L["WHATSNEW_1_56_00_MAP_PACK_GUIDE"] = "The Map Pack Guide window has been rebuilt, with scrollable text and a link to the installation guide that you can copy."
+L["WHATSNEW_1_56_00_CLASSIC_CLOSE_BUTTON"] = "Fixed the size and position of the close and lock buttons on the Atlas window in Classic clients."
 end
 
