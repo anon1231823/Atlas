@@ -239,7 +239,7 @@ function Templates.CreateCloseButton(name, parent)
 		f:SetPoint("TOPRIGHT", parent, "TOPRIGHT", -2, -14)
 	else
 		f:SetSize(36, 36)
-		f:SetPoint("TOPRIGHT", parent, "TOPRIGHT", 8, -6)
+		f:SetPoint("TOPRIGHT", parent, "TOPRIGHT", 6, -6)
 	end
 	return f
 end

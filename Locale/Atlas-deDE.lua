@@ -397,7 +397,6 @@ L["Anachronos <Keepers of Time>"] = "Anachronos <Hüter der Zeit>"
 -- Notice "2026-12-map-modules" (Atlas v1.55.01), see Data/WhatsNew.lua
 --L["WHATSNEW_2026_12_TITLE"] = "December 2026 update"
 --L["WHATSNEW_2026_12_RELEASE_NOTES"] = "Atlas now shows a What's New window after an update. Choose \"Don't show again\" to hide the notes for this version, or \"Remind me later\" to see them again at your next login."
---L["WHATSNEW_2026_12_MAP_PACK_GUIDE"] = "The Map Pack Guide window has been rebuilt, with scrollable text and a link to the installation guide that you can copy."
---L["WHATSNEW_2026_12_NEW_MAP_MODULES"] = "We have released new map modules for Dragonflight, The War Within, and Midnight expansions.\nSearch the following addons names from CurseForge and install them to access the new maps:\n* Atlas Dragonflight\n* Atlas The War Within\n* Atlas Midnight"
+--L["WHATSNEW_2026_12_NEW_MAP_MODULES"] = "We have released new map modules for Shadowlands, Dragonflight, The War Within, and Midnight expansions.\nSearch the following addons names from CurseForge and install them to access the new maps:\n* Atlas Shadowlands\n* Atlas Dragonflight\n* Atlas The War Within\n* Atlas Midnight"
 end
 

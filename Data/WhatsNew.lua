@@ -73,7 +73,6 @@ private.WhatsNewNotices = {
 		title = "WHATSNEW_2026_12_TITLE",
 		items = {
 			{ key = "WHATSNEW_2026_12_RELEASE_NOTES" },
-			{ key = "WHATSNEW_2026_12_MAP_PACK_GUIDE" },
 			{ key = "WHATSNEW_2026_12_NEW_MAP_MODULES", clients = { "retail" } },
 		},
 	},
