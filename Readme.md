@@ -74,8 +74,7 @@ position through the options.
 4. Open Atlas with `/atlas`.
 5. Select an available map category and map.
 
-For example, to browse Burning Crusade instance maps, install both Atlas and
-Atlas Burning Crusade.
+For example, to browse Burning Crusade instance maps, install both **Atlas** and **Atlas Burning Crusade**.
 
 Installing the core alone does not provide a map collection.
 
@@ -130,7 +129,10 @@ available files before installing.
 - [Warlords of Draenor](https://www.curseforge.com/wow/addons/atlas-worldofdraenor)
 - [Legion](https://www.curseforge.com/wow/addons/atlas-legion)
 - [Battle for Azeroth](https://www.curseforge.com/wow/addons/atlas-battle-for-azeroth)
-- [Atlas Shadowlands](https://www.curseforge.com/wow/addons/atlas-shadowlands)
+- [Shadowlands](https://www.curseforge.com/wow/addons/atlas-shadowlands)
+- [Dragonflight](https://www.curseforge.com/wow/addons/atlas-dragonflight)
+- [The War Within](https://www.curseforge.com/wow/addons/atlas-the-war-within)
+- [Midnight](https://www.curseforge.com/wow/addons/atlas-midnight)
 
 The **Kalimdor & Eastern Kingdoms** module was previously named "Atlas Classic
 WoW." Its name refers to the map content, not exclusively to the WoW Classic
@@ -231,6 +233,6 @@ correction.
 
 ## License
 
-Atlas is released under the GNU General Public License (GPL).
+Atlas is released under the GNU General Public License V2 (GPL).
 
 See `gpl-v2-enUS.txt` included with the project for the full license text.

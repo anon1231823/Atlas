@@ -1,4 +1,4 @@
-## Interface: 11509, 16001, 20506, 50504, 120105, 120107
+## Interface: 11509, 16001, 20506, 50504, 120107
 ## Title: Atlas
 ## Notes: Core addon for Atlas map modules and plugins
 ## Title-deDE: Atlas
