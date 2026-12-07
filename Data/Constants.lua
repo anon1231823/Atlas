@@ -360,6 +360,15 @@ constants.defaults = {
 		},
 		options_copied = false,
 	},
+	global = {
+		-- What's New notification state, see Modules/WhatsNew.lua
+		whatsNew = {
+			enabled = true,		-- show pending notices after login
+			initialized = false,	-- first run handled (fresh installs skip old notices)
+			snoozed = false,	-- "Remind me later": wait for the next real login
+			seen = {},		-- [noticeID] = true after "Don't show again"
+		},
+	},
 }
 
 constants.moduleList = {

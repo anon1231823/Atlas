@@ -49,12 +49,14 @@
 
 Data\Constants.lua
 Data\AreaIDs.xml
+Data\WhatsNew.lua
 Libs\Libs.xml
 Locale\Locales.xml
 
 # Core & Modules
 Core\Addon.lua
 Modules\StaticPopup.lua
+Modules\WhatsNew.lua
 Core\FontsTemplates.lua
 Core\Templates.lua
 Core\IngameLocales.lua

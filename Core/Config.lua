@@ -74,6 +74,17 @@ local function getAboutPanel()
 							name = addon.Notes,
 							width = "full",
 						},
+						whatsNew = {
+							order = 15,
+							type = "execute",
+							name = L["WHATSNEW_TITLE"],
+							desc = L["WHATSNEW_OPTIONS_SHOW_TIP"],
+							func = function()
+								local WhatsNew = addon:GetModule("WhatsNew")
+								---@cast WhatsNew AtlasWhatsNewModule
+								WhatsNew:ShowHistory()
+							end,
+						},
 						info = {
 							order = 20,
 							type = "group",
@@ -274,6 +285,19 @@ local function getOptions()
 							set	= function(info, value)
 								addon.db.profile.options.dropdowns.maxItems = value
 								addon:Refresh()
+							end,
+						},
+						whatsNew_enabled = {
+							order = 18,
+							type = "toggle",
+							name = L["WHATSNEW_OPTIONS_ENABLE"],
+							desc = L["WHATSNEW_OPTIONS_ENABLE_TIP"],
+							width = "double",
+							get = function()
+								return addon.db.global.whatsNew.enabled
+							end,
+							set = function(info, value)
+								addon.db.global.whatsNew.enabled = value
 							end,
 						},
 					},
