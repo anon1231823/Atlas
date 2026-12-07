@@ -113,7 +113,9 @@ local function process_Deprecated()
 			--DisableAddOn(v)
 		end
 
-		addon:GetModule("StaticPopup"):ShowOutdatedModules(entries)
+		local Popup = addon:GetModule("StaticPopup")
+		---@cast Popup AtlasPopupModule
+		Popup:ShowOutdatedModules(entries)
 	end
 end
 

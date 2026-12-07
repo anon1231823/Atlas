@@ -47,6 +47,7 @@ local _, private = ...
 ---@cast private AtlasNamespace
 local LibStub = _G.LibStub
 local addon = LibStub("AceAddon-3.0"):GetAddon(private.addon_name)
+---@cast addon AtlasAddon
 local L = LibStub("AceLocale-3.0"):GetLocale(private.addon_name)
 local AceGUI = LibStub("AceGUI-3.0")
 
@@ -56,8 +57,8 @@ local GetBuildInfo = _G.GetBuildInfo
 local format, ipairs, pairs, type, select, tonumber, print = string.format, ipairs, pairs, type, select, tonumber, print
 local tinsert, tconcat = table.insert, table.concat
 
----@class AtlasWhatsNewModule: AceModule, AceEvent-3.0
 local WhatsNew = addon:NewModule("WhatsNew", "AceEvent-3.0")
+---@cast WhatsNew AtlasWhatsNewModule
 
 local SHOW_DELAY = 5 -- seconds after login, so other login popups settle first
 local HEADER_COLOR = "|cffffd200"
@@ -88,7 +89,7 @@ end
 
 -- Returns true when the filter table matches the running client.
 -- A filter without `clients`, `minBuild` and `maxBuild` matches everything.
----@param filter table notice or item with optional clients/minBuild/maxBuild
+---@param filter AtlasWhatsNewNotice|AtlasWhatsNewItem
 ---@param client AtlasClient
 ---@param build number
 ---@return boolean
@@ -128,7 +129,6 @@ WhatsNew.Localize = localize
 ---@type table<string, string> [key] = notice id
 WhatsNew.missingKeys = {}
 
----@alias AtlasWhatsNewEntry { notice: AtlasWhatsNewNotice, title: string?, lines: string[] }
 
 -- Builds the notices that apply to this client, each with its visible lines.
 ---@param notices AtlasWhatsNewNotice[]
@@ -231,6 +231,7 @@ end
 ---@param pending boolean true for the automatic window, false for history
 function WhatsNew:ShowWindow(entries, pending)
 	local Popup = addon:GetModule("StaticPopup")
+	---@cast Popup AtlasPopupModule
 	local choice -- "dismiss" | "later" | nil (closed with Close / Escape)
 
 	local window = Popup:CreateWindow("AtlasWhatsNewFrame", {
@@ -251,6 +252,7 @@ function WhatsNew:ShowWindow(entries, pending)
 
 	if pending then
 		local dismiss = AceGUI:Create("Button")
+		---@cast dismiss AceGUIButton
 		dismiss:SetText(L["WHATSNEW_DONT_SHOW_AGAIN"])
 		dismiss:SetRelativeWidth(0.5)
 		dismiss:SetCallback("OnClick", function()
@@ -261,6 +263,7 @@ function WhatsNew:ShowWindow(entries, pending)
 		window:AddChild(dismiss)
 
 		local later = AceGUI:Create("Button")
+		---@cast later AceGUIButton
 		later:SetText(L["WHATSNEW_REMIND_LATER"])
 		later:SetRelativeWidth(0.5)
 		later:SetCallback("OnClick", function()
@@ -270,6 +273,7 @@ function WhatsNew:ShowWindow(entries, pending)
 		window:AddChild(later)
 
 		local hint = AceGUI:Create("Label")
+		---@cast hint AceGUILabel
 		hint:SetFullWidth(true)
 		hint:SetFontObject(_G.GameFontDisableSmall)
 		hint:SetText(L["WHATSNEW_REOPEN_HINT"])

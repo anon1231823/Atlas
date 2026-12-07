@@ -71,6 +71,59 @@
 ---@class AtlasDataModule : AceModule
 ---@field db AtlasDataModuleDB?
 
+---@class AtlasPopupWindowOptions
+---@field title string
+---@field width number?
+---@field height number?
+---@field statusText string?
+---@field onClose fun(widget: AceGUIFrame)?
+
+---@class AtlasPopupTextBlock
+---@field text string?
+---@field font FontObject? font object, defaults to GameFontHighlight
+---@field spacer boolean? adds an empty gap instead of text
+
+---@class AtlasPopupModule : AceModule
+---@field ShowDialog fun(self: AtlasPopupModule, name: string, text: string): Frame?
+---@field ShowMissingModules fun(self: AtlasPopupModule, list: string[])
+---@field ShowNoMapPack fun(self: AtlasPopupModule)
+---@field ShowOutdatedModules fun(self: AtlasPopupModule, list: string[])
+---@field ShowMapPackGuide fun(self: AtlasPopupModule)
+---@field CreateWindow fun(self: AtlasPopupModule, name: string, options: AtlasPopupWindowOptions): AceGUIFrame
+---@field AddScrollBlocks fun(self: AtlasPopupModule, parent: AceGUIContainer, blocks: AtlasPopupTextBlock[], height: number): AceGUIScrollFrame
+---@field AddScrollText fun(self: AtlasPopupModule, parent: AceGUIContainer, text: string, height: number): AceGUIScrollFrame
+---@field AddCopyBox fun(self: AtlasPopupModule, parent: AceGUIContainer, label: string, url: string): AceGUIEditBox
+---@field PresentWindow fun(self: AtlasPopupModule, window: AceGUIFrame)
+---@field OnInitialize fun(self: AtlasPopupModule)
+
+---@alias AtlasWhatsNewEntry { notice: AtlasWhatsNewNotice, title: string?, lines: string[] }
+
+---@class AtlasWhatsNewModule : AceModule, AceEvent-3.0
+---@field CLIENT_TOKENS table<AtlasClientToken, string> client token -> AtlasClient field name
+---@field missingKeys table<string, string> [locale key] = notice id, for keys without text
+---@field Localize fun(key: string): string?
+---@field IsClientMatch fun(self: AtlasWhatsNewModule, filter: AtlasWhatsNewNotice|AtlasWhatsNewItem, client: AtlasClient, build: number): boolean
+---@field CollectNotices fun(self: AtlasWhatsNewModule, notices: AtlasWhatsNewNotice[], client: AtlasClient, build: number, seen: table<string, boolean>?): AtlasWhatsNewEntry[]
+---@field BuildBlocks fun(self: AtlasWhatsNewModule, entries: AtlasWhatsNewEntry[]): AtlasPopupTextBlock[]
+---@field FormatEntries fun(self: AtlasWhatsNewModule, entries: AtlasWhatsNewEntry[]): string
+---@field GetState fun(self: AtlasWhatsNewModule): AtlasWhatsNewState
+---@field MarkSeen fun(self: AtlasWhatsNewModule, entries: { notice: AtlasWhatsNewNotice }[])
+---@field GetPending fun(self: AtlasWhatsNewModule): AtlasWhatsNewEntry[]
+---@field GetAll fun(self: AtlasWhatsNewModule): AtlasWhatsNewEntry[]
+---@field ShowWindow fun(self: AtlasWhatsNewModule, entries: AtlasWhatsNewEntry[], pending: boolean)
+---@field ShowHistory fun(self: AtlasWhatsNewModule)
+---@field ShowPending fun(self: AtlasWhatsNewModule): boolean
+---@field TryShowPending fun(self: AtlasWhatsNewModule)
+---@field PLAYER_REGEN_ENABLED fun(self: AtlasWhatsNewModule)
+---@field PLAYER_ENTERING_WORLD fun(self: AtlasWhatsNewModule, event: string, isInitialLogin: boolean?, isReloadingUi: boolean?)
+---@field OnInitialize fun(self: AtlasWhatsNewModule)
+---@field OnEnable fun(self: AtlasWhatsNewModule)
+
+-- AceGUI EditBox:SetReadOnly() was added in newer Ace3 releases and is
+-- missing from the bundled Ace3 annotations; AddCopyBox checks for it.
+---@class AceGUIEditBox
+---@field SetReadOnly fun(self: AceGUIEditBox, readOnly: boolean)?
+
 ---@class AtlasAddon : AceAddon
 ---@field isFreshInstall boolean true when AtlasDB did not exist before this session
 ---@field db table

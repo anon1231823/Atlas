@@ -525,7 +525,9 @@ end
 
 local function isModuleOrPluginLoaded()
 	if (ATLAS_MODULE_MENUS == 0 and ATLAS_PLUGIN_MENUS == 0) then
-		addon:GetModule("StaticPopup"):ShowNoMapPack()
+		local Popup = addon:GetModule("StaticPopup")
+		---@cast Popup AtlasPopupModule
+		Popup:ShowNoMapPack()
 
 		LDB.OnTooltipShow = function(tooltip)
 			if not tooltip or not tooltip.AddLine then return end
@@ -1602,7 +1604,9 @@ local function check_Modules()
 		end
 	end
 	if (#List > 0) then
-		addon:GetModule("StaticPopup"):ShowMissingModules(List)
+		local Popup = addon:GetModule("StaticPopup")
+		---@cast Popup AtlasPopupModule
+		Popup:ShowMissingModules(List)
 	end
 end
 

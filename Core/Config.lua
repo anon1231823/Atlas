@@ -80,7 +80,9 @@ local function getAboutPanel()
 							name = L["WHATSNEW_TITLE"],
 							desc = L["WHATSNEW_OPTIONS_SHOW_TIP"],
 							func = function()
-								addon:GetModule("WhatsNew"):ShowHistory()
+								local WhatsNew = addon:GetModule("WhatsNew")
+								---@cast WhatsNew AtlasWhatsNewModule
+								WhatsNew:ShowHistory()
 							end,
 						},
 						info = {

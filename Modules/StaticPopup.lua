@@ -46,6 +46,7 @@ local _, private = ...
 ---@cast private AtlasNamespace
 local LibStub = _G.LibStub
 local addon = LibStub("AceAddon-3.0"):GetAddon(private.addon_name)
+---@cast addon AtlasAddon
 local L = LibStub("AceLocale-3.0"):GetLocale(private.addon_name)
 local AceGUI = LibStub("AceGUI-3.0")
 
@@ -60,8 +61,8 @@ local OKAY = _G.OKAY
 local print = _G.print
 local pairs, ipairs, type, tinsert, tconcat = pairs, ipairs, type, table.insert, table.concat
 
----@class AtlasPopupModule: AceModule
 local Popup = addon:NewModule("StaticPopup")
+---@cast Popup AtlasPopupModule
 
 local MAP_PACK_GUIDE_URL = "https://github.com/arithmandar/Atlas/wiki/Atlas-Map-Packs-and-Plugins"
 local LIST_COLOR = "|cff6666ff"
@@ -189,25 +190,21 @@ end
 -- AceGUI pool because each one owns a global frame name for Escape-to-close.
 local windows = {}
 
----@class AtlasPopupWindowOptions
----@field title string
----@field width number?
----@field height number?
----@field statusText string?
----@field onClose fun(widget: table)?
-
 -- Creates or returns a reusable AceGUI "Frame" window.
 -- Callers add widgets with window:AddChild() after window:ReleaseChildren().
 ---@param name string global frame name, used for UISpecialFrames
 ---@param options AtlasPopupWindowOptions
----@return table widget AceGUI Frame widget
+---@return AceGUIFrame widget
 function Popup:CreateWindow(name, options)
 	local window = windows[name]
 	if not window then
 		window = AceGUI:Create("Frame")
+		---@cast window AceGUIFrame
 		window:EnableResize(false)
 		window:SetLayout("Flow")
 
+		-- The global name lets UISpecialFrames close the window with Escape.
+		---@diagnostic disable-next-line: invisible
 		_G[name] = window.frame
 		tinsert(UISpecialFrames, name)
 		windows[name] = window
@@ -227,31 +224,29 @@ function Popup:CreateWindow(name, options)
 	return window
 end
 
----@class AtlasPopupTextBlock
----@field text string?
----@field font table? font object, defaults to GameFontHighlight
----@field spacer boolean? adds an empty gap instead of text
-
 -- Adds a fixed-height scroll area with one full-width label per block.
 -- Separate labels keep each paragraph measured on its own, so a long block
 -- cannot push the following ones out of view.
----@param parent table AceGUI container
+---@param parent AceGUIContainer
 ---@param blocks AtlasPopupTextBlock[]
 ---@param height number
----@return table scroll AceGUI ScrollFrame widget
+---@return AceGUIScrollFrame scroll
 function Popup:AddScrollBlocks(parent, blocks, height)
 	local holder = AceGUI:Create("SimpleGroup")
+	---@cast holder AceGUISimpleGroup
 	holder:SetFullWidth(true)
 	holder:SetHeight(height)
 	holder:SetLayout("Fill")
 	parent:AddChild(holder)
 
 	local scroll = AceGUI:Create("ScrollFrame")
+	---@cast scroll AceGUIScrollFrame
 	scroll:SetLayout("List")
 	holder:AddChild(scroll)
 
 	for _, block in ipairs(blocks) do
 		local label = AceGUI:Create("Label")
+		---@cast label AceGUILabel
 		label:SetFullWidth(true)
 		if block.spacer then
 			label:SetText(" ")
@@ -266,33 +261,34 @@ function Popup:AddScrollBlocks(parent, blocks, height)
 end
 
 -- Adds a fixed-height scroll area with a single full-width label.
----@param parent table AceGUI container
+---@param parent AceGUIContainer
 ---@param text string
 ---@param height number
----@return table scroll AceGUI ScrollFrame widget
+---@return AceGUIScrollFrame scroll
 function Popup:AddScrollText(parent, text, height)
 	return self:AddScrollBlocks(parent, { { text = text } }, height)
 end
 
 -- Shows a window and lays it out again on the next frame, once the frame has
 -- its final size, so wrapped labels get their correct height.
----@param window table AceGUI Frame widget
+---@param window AceGUIFrame
 function Popup:PresentWindow(window)
 	window:Show()
 	C_Timer.After(0, function()
-		if window.frame:IsShown() then
+		if window:IsShown() then
 			window:DoLayout()
 		end
 	end)
 end
 
 -- Adds a read-only, selectable URL box so users can copy the address.
----@param parent table AceGUI container
+---@param parent AceGUIContainer
 ---@param label string
 ---@param url string
----@return table editBox AceGUI EditBox widget
+---@return AceGUIEditBox editBox
 function Popup:AddCopyBox(parent, label, url)
 	local box = AceGUI:Create("EditBox")
+	---@cast box AceGUIEditBox
 	box:SetFullWidth(true)
 	box:SetLabel(label)
 	box:SetText(url)
