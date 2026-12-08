@@ -381,18 +381,18 @@ L["Nozari <Keepers of Time>"] = "Нозари <Хранители Времени
 L["Anachronos <Keepers of Time>"] = "Анахронос <Хранители Времени>"
 
 -- What's New notification (Modules/WhatsNew.lua, Data/WhatsNew.lua)
---L["WHATSNEW_TITLE"] = "What's New in Atlas"
---L["WHATSNEW_STATUS"] = "Atlas version: %s"
---L["WHATSNEW_DONT_SHOW_AGAIN"] = "Don't show again"
---L["WHATSNEW_REMIND_LATER"] = "Remind me later"
---L["WHATSNEW_REOPEN_HINT"] = "You can reopen this window from the Atlas page in the AddOns settings."
---L["WHATSNEW_NOTHING"] = "There are no release notes for your game client."
---L["WHATSNEW_OPTIONS_ENABLE"] = "Show What's New after Atlas updates"
---L["WHATSNEW_OPTIONS_ENABLE_TIP"] = "Show the new features once when you log in with a new version of Atlas."
---L["WHATSNEW_OPTIONS_SHOW_TIP"] = "Show the release notes that apply to your game client."
+L["WHATSNEW_TITLE"] = "Что нового в Atlas"
+L["WHATSNEW_STATUS"] = "Версия Atlas: %s"
+L["WHATSNEW_DONT_SHOW_AGAIN"] = "Больше не показывать"
+L["WHATSNEW_REMIND_LATER"] = "Напомнить позже"
+L["WHATSNEW_REOPEN_HINT"] = "Это окно можно снова открыть на странице Atlas в настройках аддонов."
+L["WHATSNEW_NOTHING"] = "Для вашего игрового клиента нет примечаний к выпуску."
+L["WHATSNEW_OPTIONS_ENABLE"] = "Показывать список изменений после обновлений Atlas"
+L["WHATSNEW_OPTIONS_ENABLE_TIP"] = "Показывать новые функции один раз при входе с новой версией Atlas."
+L["WHATSNEW_OPTIONS_SHOW_TIP"] = "Показывать примечания к выпуску для вашего игрового клиента."
 -- Notice "2026-12-map-modules" (Atlas v1.55.01), see Data/WhatsNew.lua
---L["WHATSNEW_2026_12_TITLE"] = "December 2026 update"
---L["WHATSNEW_2026_12_RELEASE_NOTES"] = "Atlas now shows a What's New window after an update. Choose \"Don't show again\" to hide the notes for this version, or \"Remind me later\" to see them again at your next login."
---L["WHATSNEW_2026_12_NEW_MAP_MODULES"] = "We have released new map modules for Shadowlands, Dragonflight, The War Within, and Midnight expansions.\nSearch the following addons names from CurseForge and install them to access the new maps:\n* Atlas Shadowlands\n* Atlas Dragonflight\n* Atlas The War Within\n* Atlas Midnight"
+L["WHATSNEW_2026_12_TITLE"] = "Обновление за декабрь 2026 года"
+L["WHATSNEW_2026_12_RELEASE_NOTES"] = "Теперь после обновления Atlas показывает окно со списком изменений. Выберите \"Больше не показывать\", чтобы скрыть примечания для этой версии, или \"Напомнить позже\", чтобы снова увидеть их при следующем входе."
+L["WHATSNEW_2026_12_NEW_MAP_MODULES"] = "Мы выпустили новые модули карт для дополнений Shadowlands, Dragonflight, The War Within и Midnight.\nНайдите в CurseForge следующие названия аддонов и установите их, чтобы получить доступ к новым картам:\n* Atlas Shadowlands\n* Atlas Dragonflight\n* Atlas The War Within\n* Atlas Midnight"
 end
 
